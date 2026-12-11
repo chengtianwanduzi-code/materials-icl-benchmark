@@ -1,53 +1,47 @@
-# Strict Post-Cutoff Cross-Material OOD Benchmark (`v2.0.0` Sealed & `v2.1.0` Expansion)
+# Strict post-cutoff materials benchmark v2.1.0
 
-To evaluate zero-training in-context learning (ICL) and residual-driven scientific discovery without pretraining memorization or selection bias, we constructed a deterministic, journal-level, post-cutoff external benchmark spanning four experimental materials domains.
+The release registered on **11 December 2026** includes **797** core observations from **122** original research DOIs across **9 experimental properties and 3 material systems**. The archive preserves **50** verified observations from **8** DOIs across **4 additional properties**. The full collection contains **847 observations**, **299 distinct materials or formulations**, and **128 source DOIs**.
 
-> **Evaluation integrity notice**: To prevent contamination prior to manuscript publication, ground-truth measurement labels and isolated blind-audit provenance files (`blind_audit_only/`) are withheld from this public preview repository. Only aggregate cohort statistics and protocol specifications are published here.
+## Protocol
 
-## 1. Anti-Contamination Protocol
+- Material identities and their sample-specific experimental answers require post-cutoff first-publication evidence. The inclusive cutoff is **28 February 2026**, with sources drawn from the fixed 1 March to 26 November 2026 corpus. The targeted glass-transition review contributed 5 observations from that corpus, bringing the endpoint to 39 observations and 8 original research DOIs.
+- The isolation check covers **52 pinned public training and validation assets** and the registered SciGlass and Deep4Chem references. The composition, repeat-unit, and molecular identity checks found zero exact or near overlaps among admitted observations.
+- Prediction inputs contain composition, polymer repeat-unit structure, or chromophore and solvent as appropriate. Each retained query has a separate score label and physical audit evidence. All 6,776 blind-field injection probes were rejected, and all 800 linked audit files passed SHA-256 verification.
+- The fixed corpus reflects journal accessibility and search coverage. The final glass-transition review was a targeted check of three locally available studies.
 
-- **Unified knowledge cutoff**: **`2026-02-28`** (inclusive); external publication window locked to **`2026-03-01` – `2026-11-26`**.
-- **Deterministic journal-level admission**: Exclusions for full-text accessibility are applied strictly at the **journal (ISSN-L) level** (826-journal OA whitelist + expanded cross-material OA whitelist meeting automated full-text availability thresholds), preventing per-article cherry-picking.
-- **Sample-level first-publication & training zero-overlap**: Every admitted observation is verified against its original printed table/text, checked for first-public chronology post-cutoff, and deduplicated against **37+ pinned public training assets** (e.g., Polymer Benchmark 2026, PolyGraphMT, RefractiveIndexGPT, SciGlass v2.0, Deep4Chem v2/v3, and Matbench/alloy corpora).
-- **Strict public-benchmark static I/O parity**:
-  - **Polymers**: linear homopolymer double-`*` `repeat_psmiles` (RDKit validated); composites, blends, copolymers, and crosslinked networks excluded.
-  - **Alloys**: closed quantitative `at.%` / `wt.%` bulk composition; unquantified commercial trade grades excluded.
-  - **Inorganic non-metallic glasses**: normalized oxide/element molar fractions; phase-separated or glass-ceramic composites excluded.
-  - **Organic photophysical small molecules**: canonical chromophore SMILES + single pure solvent SMILES (solution measurements only).
-- **Physical blind-audit isolation**: Non-static processing histories, characterization notes, and author mechanistic discussions are stored exclusively in physically separated `blind_audit_only/` archives for downstream blind residual-discovery scoring (`4,200/4,200` blind-field injection tests rejected in `v2.0.0`).
+## Endpoint criteria and coverage
 
-## 2. Sealed `v2.0.0` Release Summary (Adopted 2026-12-08)
+After inspecting endpoint coverage and before model prediction, we set four joint leaderboard criteria. Each endpoint requires at least **30 observations**, at least **7 unique source DOIs**, an **effective DOI count of at least 5**, and a **largest single-DOI share strictly below 50%**. The effective DOI count is N² / Σnⱼ², where nⱼ is the number of measurements contributed by study j. The exact counts determine eligibility. The rounded values below summarize concentration.
 
-`v2.0.0` seals **525 verified primary experimental observations** across **173 unique materials/formulations**, **279 distinct static input combinations**, **76 DOIs**, **4 material families**, and **13 experimental properties** (`0` cross-queue duplicates, `517/517` physical blind archives verified, `37/37` release assets SHA-256 verified; 6 historical crystal DFT records are preserved separately).
+| Status | Material system | Endpoint | Observations | Materials | Static inputs | DOIs | Effective DOIs | Largest DOI |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Core | Organic photophysics | `O_Lambda_em` | 170 | 67 | 169 | 31 | 19.14 | 16/170 |
+| Core | Organic photophysics | `O_Lambda_abs` | 115 | 54 | 115 | 28 | 19.14 | 10/115 |
+| Core | Organic photophysics | `O_PLQY` | 96 | 46 | 95 | 21 | 11.58 | 17/96 |
+| Core | Alloys | `A_HV` | 146 | 76 | 76 | 34 | 14.66 | 28/146 |
+| Core | Alloys | `A_YS` | 72 | 50 | 50 | 34 | 24.92 | 6/72 |
+| Core | Alloys | `A_UTS` | 67 | 45 | 45 | 37 | 26.25 | 6/67 |
+| Core | Alloys | `A_Elongation` | 41 | 27 | 27 | 17 | 11.92 | 6/41 |
+| Core | Inorganic glasses | `G_Density_exp` | 51 | 51 | 51 | 14 | 10.79 | 6/51 |
+| Core | Inorganic glasses | `G_Tg` | 39 | 39 | 39 | 8 | 7.49 | 6/39 |
+| Archive | Homopolymers | `P_Tg` | 24 | 13 | 14 | 4 | 1.88 | 17/24 |
+| Archive | Homopolymers | `P_Tm` | 10 | 5 | 5 | 3 | 1.85 | 7/10 |
+| Archive | Inorganic glasses | `G_Young` | 13 | 13 | 13 | 2 | 1.17 | 12/13 |
+| Archive | Inorganic glasses | `G_HV` | 3 | 3 | 3 | 1 | 1.00 | 3/3 |
+| Zero coverage | Homopolymers | `P_Density_exp` | 0 | 0 | 0 | 0 | — | — |
+| Zero coverage | Homopolymers | `P_nD_exp` | 0 | 0 | 0 | 0 | — | — |
+| Zero coverage | Inorganic glasses | `G_nD_exp` | 0 | 0 | 0 | 0 | — | — |
 
-| Material System | Sealed `v2.0.0` Obs. | Unique Materials / Formulations | Distinct Static Inputs | Unique DOIs |
-| --- | ---: | ---: | ---: | ---: |
-| Organic photophysics | 344 | 80 | 185 | 40 |
-| Alloys (mechanical) | 102 | 38 | 38 | 23 |
-| Inorganic glasses | 49 | 41 | 41 | 10 |
-| Polymers (homopolymers) | 30 | 14 | 15 | 3 |
-| **Total (`v2.0.0`)** | **525** | **173** | **279** | **76** |
+All models and peer baselines use the same core membership for a given endpoint. The four archive endpoints retain their individual evidence and are outside the default leaderboard. Three more endpoints have zero eligible observations.
 
-## 3. Property-Level Breakdown & `v2.1.0` Deep-Mine Expansion
+## Release and comparison cohorts
 
-Following `v2.0.0`, an article-level LLM entity-resolution pass (resolving parametric composition series, cross-table sample labels, and institutional prior-art PDFs) expanded coverage without adding any new 2026 literature beyond the sealed corpus:
+| Cohort | Observations or states | Properties | Role |
+| --- | ---: | ---: | --- |
+| Historical r34 shared-training matrix | 463 | 11 | Cohort underlying the historical shared-training scores |
+| Registered v1.0.0 | 507 | 11 supported | Registered historical strict-isolation cohort |
+| Sealed v2.0.0 | 525 | 13 | Post-cutoff predecessor spanning four material systems |
+| Registered v2.1.0 core | 797 | 9 | Default post-cutoff leaderboard |
+| v2.1.0 archive | 50 | 4 | Verified observations for endpoints below the coverage thresholds |
 
-- **Locked `v2.1.0` increments**: Inorganic glasses (**`49 → 101`**, `+52`, including `G_Young` `1 → 13` and `G_Tg` `11 → 34`) and Organic photophysics (**`344 → 381`**, `+37`).
-- **Finalizing `v2.1.0` increments**: Alloys & Polymers (`+26` itemized in the deep-mine ledger + `+7` additional alloy observations verified from institutional prior-art PDFs currently folding into final closeout).
-
-| System | Property | Unit | Sealed `v2.0.0` | Itemized `v2.1.0` Increment | Itemized Total (`v2.1.0` Draft) | Status |
-| --- | --- | --- | ---: | ---: | ---: | --- |
-| Organic | `O_Lambda_em` | nm | 154 | +16 | **170** | Locked |
-| Organic | `O_Lambda_abs` | nm | 111 | +4 | **115** | Locked |
-| Organic | `O_PLQY` | 1 | 79 | +17 | **96** | Locked |
-| Alloy | `A_HV` | HV | 50 | +7 | **57** | Finalizing* |
-| Alloy | `A_Elongation` | % | 19 | +6 | **25** | Finalizing* |
-| Alloy | `A_YS` | MPa | 17 | +7 | **24** | Finalizing* |
-| Alloy | `A_UTS` | MPa | 16 | +4 | **20** | Finalizing* |
-| Glass | `G_Density_exp` | g/cm³ | 34 | +17 | **51** | Locked |
-| Glass | `G_Tg` | K | 11 | +23 | **34** | Locked |
-| Glass | `G_Young` | GPa | 1 | +12 | **13** | Locked |
-| Glass | `G_HV` | GPa | 3 | 0 | **3** | Locked |
-| Polymer | `P_Tg` | K | 20 | +2 | **22** | Finalizing* |
-| Polymer | `P_Tm` | K | 10 | 0 | **10** | Finalizing* |
-| **Total** | **13 properties** | — | **525** | **+115** | **640*** | *+7 manual-PDF alloy obs. finalizing* |
+[Coverage figure (PNG)](../figures/fig3_ood_v2_benchmark_coverage.png) · [Vector PDF](../figures/fig3_ood_v2_benchmark_coverage.pdf)

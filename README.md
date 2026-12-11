@@ -1,6 +1,6 @@
 # Transparent In-Context Learning and Cross-Material Post-Cutoff Benchmarking for Materials Property Prediction
 
-**Research progress preview · 9 December 2026 · Manuscript in preparation**
+**Research progress preview · 11 December 2026 · Manuscript in preparation**
 
 We investigate whether general-purpose language models using zero-training in-context learning (ICL) can match or surpass domain-specialized materials models under **strict temporal and material isolation**, and whether structured first-order reasoning plus systematic prediction residuals ($P_{\text{obs}} = \hat{P}_{\text{1st-order}} + r_{\text{discovery}}$) enable blind scientific discovery on genuinely unseen post-cutoff materials.
 
@@ -8,7 +8,7 @@ We investigate whether general-purpose language models using zero-training in-co
 
 ## 1. Cross-Material Peer Comparison Matrix (Author-Aligned, 169/169 Cells)
 
-Under identical public training splits, static benchmark inputs, and strict post-cutoff external cohorts (**463 evaluation states across 143 distinct materials, 43 sources, and 11 properties**), we compare 7 LLM configurations (full-context ICL, retrieval ICL, and no-example direct prediction across GPT and DeepSeek families) against **17 author-aligned peer and traditional baselines** (`42/42` specialized model–property configurations aligned to original paper architectures, optimizers, and schedules; 3 independent repeats per cell).
+Under identical public training splits, static benchmark inputs, and the historical r34 strict-isolation cohort (**463 measurement states across 143 distinct materials, 43 sources, and 11 properties**), we compare 7 LLM configurations (full-context ICL, retrieval ICL, and no-example direct prediction across GPT and DeepSeek families) against **17 author-aligned peer and traditional baselines** (`42/42` specialized model–property configurations aligned to original paper architectures, optimizers, and schedules; 3 independent repeats per cell).
 
 > **Figure downloads**: [English PNG](figures/fig1_strict_ood_comparison_matrix.png) · [English Vector PDF](figures/fig1_strict_ood_comparison_matrix.pdf) · [**中文矩阵图 (PNG)**](figures/fig1_strict_ood_comparison_matrix_zh.png) · [中文矢量版 (PDF)](figures/fig1_strict_ood_comparison_matrix_zh.pdf)
 
@@ -42,23 +42,22 @@ To test whether structured neighbor-difference reasoning and nested calibration 
 
 ---
 
-## 3. Next-Generation Post-Cutoff (`> 2026-02-28`) Multi-System OOD Benchmark (`v2.0.0` & `v2.1.0`)
+## 3. Post-Cutoff Cross-Material OOD Benchmark v2.1.0
 
-To eliminate pretraining-cutoff ambiguity across modern multi-family LLMs and broaden experimental diversity beyond the `v1.0.0` 463-state cohort, we built and sealed a deterministic post-cutoff OOD benchmark (**knowledge cutoff `2026-02-28`**, publication window **`2026-03-01` – `2026-11-26`**) spanning **Organic Photophysics**, **Alloys**, **Inorganic Non-Metallic Glasses**, and **Homopolymers**.
+The benchmark pairs primary experimental measurements with static material inputs. The knowledge cutoff is **28 February 2026** and the fixed source window runs from **1 March to 26 November 2026**. The release was registered on **11 December 2026**.
 
-> **Figure downloads**: [PNG](figures/fig3_ood_v2_benchmark_coverage.png) · [Vector PDF](figures/fig3_ood_v2_benchmark_coverage.pdf) · [Protocol & Full Breakdown](results/ood-v2-benchmark.md)
+![Post-cutoff cross-material validation coverage](figures/fig3_ood_v2_benchmark_coverage.png)
 
-![Post-Cutoff Cross-Material OOD Benchmark Coverage](figures/fig3_ood_v2_benchmark_coverage.png)
+[Figure PNG](figures/fig3_ood_v2_benchmark_coverage.png) · [Vector PDF](figures/fig3_ood_v2_benchmark_coverage.pdf) · [Coverage, endpoint criteria, and release history](results/ood-v2-benchmark.md)
 
-- **Sealed `v2.0.0` baseline (2026-12-08)**: **525** verified primary experimental observations across **173** unique materials/formulations, **76** DOIs, **4** material families, and **13** experimental properties (`0` cross-queue duplicates, `517/517` physical blind-audit archives verified, `4,200/4,200` blind-field injection tests rejected).
-- **Ongoing `v2.1.0` deep-mine & prior-art verification**:
-  - **Locked**: Inorganic Glasses doubled from **`49 → 101` (+52)**—including $T_g$ **`11 → 34`** and Young's modulus **`1 → 13`**—and Organic Photophysics expanded **`344 → 381` (+37)**.
-  - **Finalizing**: Alloys & Polymers have **`+26`** itemized additions (`102 → 126` Alloys, `30 → 32` Polymers) plus **`+7`** additional institutional-PDF alloy verifications currently completing final ledger closeout.
+- **Default leaderboard** — **797** primary experimental observations from **122** source DOIs across **9 properties and 3 material systems**. Organic photophysics contributes 381, alloys 326, and inorganic glasses 90.
+- **Archived endpoints** — **50** verified observations from **8** source DOIs across **4 properties** with limited sample or source coverage. Another three endpoints have zero eligible observations.
+- **Isolation checks** — All 847 retained observations were checked against **52 pinned public training and validation assets** and the applicable SciGlass and Deep4Chem references. The registered identity checks found zero exact or near overlaps.
 
 ---
 
 ## Scope & Transparency Notes
 
-1. **Cohort distinction**: Section 1's 169/169 matrix evaluates the completed `v1.0.0` strict isolation cohort (463 states / 143 materials). Full multi-family LLM and peer re-evaluation on the expanded post-`2026-02-28` four-system benchmark (`v2.0.0` / `v2.1.0`) is the immediate next milestone after `v2.1.0` freeze.
-2. **Small-sample endpoints in `v1.0.0`**: Several `v1.0.0` endpoints have small material counts (e.g., $T_m$: $m=4$; crystal moduli: $m=7$; PBE band gap: $m=9$, with 7 zero-gap metals). Tables report both evaluation states ($n$) and distinct materials ($m$).
-3. **Blind-test protection**: Ground-truth labels for `v2.0.0`/`v2.1.0` and isolated `blind_audit_only/` archives are withheld from this public repository until evaluation completion.
+1. The historical r34 matrix in Section 1 uses **463 measurement states across 11 properties**. The separately registered **v1.0.0** release contains **507 states**. The r34 scores describe its own cohort.
+2. The **v2.0.0** release contains **525** observations across **13** experimental properties. The **v2.1.0** leaderboard shown above uses its own post-cutoff cohort. No v2.1.0 model scores are reported here.
+3. The preview contains aggregate coverage. Sample-level labels, identities, and audit records are held in the private evaluation package.
