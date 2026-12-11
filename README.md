@@ -61,6 +61,7 @@ To evaluate frontier language models and domain-specialized baselines under veri
 
 | Provenance Documentation & Machine-Readable Registries | Contents | Link |
 | --- | --- | --- |
+| **Pre-registered evaluation protocol (`v2.1.0`)** | Locked pre-prediction protocol specifying SHA-256 dataset commitments, frozen language-model snapshots and open-weight commits, 5-NN retrieval and label-permutation seeds, 3-system peer retraining rules, DOI-cluster bootstrap inference, and cost accounting | [preregistration-v2-1.md](results/preregistration-v2-1.md) |
 | **Data curation and provenance descriptor** | *Scientific Data*-format `Methods`, `Data Records`, `Technical Validation`, and `Usage Notes` (verbatim OpenAlex queries, five-registry temporal screening, 16-task definitions, canonicalization tolerances, and SHA-256 pre-commitments) | [data-provenance-and-reproducibility.md](results/data-provenance-and-reproducibility.md) |
 | **1,102-journal eligibility registry (`CSV`)** | `ISSN-L` / OpenAlex source IDs, discovery counts, full-text verification rates, and $\ge 50\%$ accessibility decisions (`826` base + `99` extension = `925` eligible journals) | [journal_disposition_1102.csv](data/journal_disposition_1102.csv) |
 | **55 pinned training & reference datasets (`CSV`)** | Registered dataset IDs, upstream benchmark collections, deduplication roles, and SHA-256 file digests (`52` alloy/polymer + `3` `SciGlass`/`Deep4Chem`) | [pinned_training_and_reference_assets_55.csv](data/pinned_training_and_reference_assets_55.csv) |
