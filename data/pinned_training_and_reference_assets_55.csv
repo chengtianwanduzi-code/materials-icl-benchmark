@@ -1,0 +1,56 @@
+asset_index,registered_id,material_system,upstream_collection,artifact_filename,isolation_role,sha256
+1,CORPUS-039,Homopolymers,PolyBench26 MD_5000,homopolymer_density.csv,Pinned public training pool,b8a576b9fa2749cf943940367147b05baf01d8cd3e48cbaf9431b04d801b34b7
+2,CORPUS-040,Homopolymers,PolyBench26 MD_5000,homopolymer_refractive_index.csv,Pinned public training pool,d2089e5519f07a451cd1eab05980b88f4007a4347d2a2c87c0a8e4b7700a814c
+3,CORPUS-042,Homopolymers,OpenPoly literature compilation,final_polymer_properties_fromliterature.csv,Pinned public training pool,8de5baf76f79610fe9173e63c65b824714aeb8445f9d670e1767956ea9db5eb3
+4,CORPUS-008,Homopolymers,PolyMetriX Tg,Tg.csv,Pinned public training pool,b6d2b9f83419c94c5b24200b0288d9a7b53256931d87ffc1533c8884119a09d3
+5,CROSS-REF-Deep4Chem-v2,Organic photophysics,Deep4Chem v2,Deep4Chem-v2.csv,Cross-material reference & training pool,931948b68bc090afc8c067fe294ed6d62352c6df1a72ddfdca24edf323fb2726
+6,CROSS-REF-Deep4Chem-v3,Organic photophysics,Deep4Chem v3,Deep4Chem-v3.csv,Cross-material reference & training pool,f92a55144c46ca0a0ef063c5ea82996161d65ea5c21643796cdeb897e173994c
+7,CROSS-REF-SciGlass-v2.0,Inorganic glasses,SciGlass v2.0,SciGlass-v2.0.zip,Cross-material reference & training pool,476fba156fd0dd6f31ad1be8075084c82f00976431c93ec35e1647ecc2169554
+8,CORPUS-005,Homopolymers,MMPolymer 8-property benchmark,EPS.csv,Pinned public training pool,240dbd97348ecd21353193ffb3dd368db89c2308c38c87121e3a92e41b3f647f
+9,CORPUS-007,Homopolymers,MMPolymer 8-property benchmark,Eat.csv,Pinned public training pool,e9fe7bea865a050851431f385f85ad578347f14bfe48d182a427cffae69bfdd6
+10,CORPUS-002,Homopolymers,MMPolymer 8-property benchmark,Eea.csv,Pinned public training pool,5dc376ae8419df14a65598a88ea8eddc150f382a592055532927c9160b7d67ee
+11,CORPUS-001,Homopolymers,MMPolymer 8-property benchmark,Egb.csv,Pinned public training pool,ec1e16c59a9c8557b2d20ae9de001ff7eebc09b6003b529e5b048fe239538be2
+12,CORPUS-000,Homopolymers,MMPolymer 8-property benchmark,Egc.csv,Pinned public training pool,e1ccd79b3c1a01f2f76d43239c2ac5fbaecb4c84a986ed31cf45beaa48ee0541
+13,CORPUS-003,Homopolymers,MMPolymer 8-property benchmark,Ei.csv,Pinned public training pool,3fd6cc75ab5258deed0806b0621959b5bcd8cb6ef30738d1bfbda3080074fd70
+14,CORPUS-006,Homopolymers,MMPolymer 8-property benchmark,Nc.csv,Pinned public training pool,766777296bb0be57a46a7bd2ce34e8bf292dcf714151e4bd7b17f2d6d1b7e01d
+15,CORPUS-004,Homopolymers,MMPolymer 8-property benchmark,Xc.csv,Pinned public training pool,ec98baa76e49c227fc62ab86f4aa41e26582f34c0740824b23e9bed0caecd94d
+16,CORPUS-032,Homopolymers,PerioGT benchmark datasets,eat.csv,Pinned public training pool,74f0688058002c169c9ae8cc2307a04a0be2176a483b2211742eca71c8fca6e0
+17,CORPUS-033,Homopolymers,PerioGT benchmark datasets,eea.csv,Pinned public training pool,3686258d43bed2aae744ccfaf9c7f8cc43867e2ae4d3816f3dacd43bc55c06b2
+18,CORPUS-034,Homopolymers,PerioGT benchmark datasets,egb.csv,Pinned public training pool,14667622e0b600f434dcf65e39004bc0bd7b932e7340b8800f451644016e801e
+19,CORPUS-035,Homopolymers,PerioGT benchmark datasets,egc.csv,Pinned public training pool,d779e1777e7f25bf367dae2a2bf72659dba26345eb45dbc2cde73cdd461a9a14
+20,CORPUS-036,Homopolymers,PerioGT benchmark datasets,ei.csv,Pinned public training pool,961bc75fd773457979df97562ec7a3f54188b09819e6d51aaf59d0ee8221d572
+21,CORPUS-037,Homopolymers,PerioGT benchmark datasets,eps.csv,Pinned public training pool,9f2aa17463c497cef4a171c78881e7b30ceff7d5a5850a9ec7ebff2f40b0ffcf
+22,CORPUS-038,Homopolymers,PerioGT benchmark datasets,nc.csv,Pinned public training pool,c21ee8b492ca14510ac6b52e556745e8cc033749f2d34c6b737fc71001f540f0
+23,CORPUS-018,Homopolymers,Historical r10 polymer retrieval bank,CO2.jsonl,Pinned historical retrieval bank,94cbdad8699c4c06a1bb75038f1c182cb43eff7adeda2d3795c130cc061c8279
+24,CORPUS-019,Homopolymers,Historical r10 polymer retrieval bank,Density.jsonl,Pinned historical retrieval bank,8898044d04bbb6a7074ae43fd8a92e4fbcea6e671e69121a7f69525e6131b72d
+25,CORPUS-020,Homopolymers,Historical r10 polymer retrieval bank,E.jsonl,Pinned historical retrieval bank,99b21b95d806e3b1172f0bb7abb1941d76d57bbaf092108a5aef0374619a746c
+26,CORPUS-021,Homopolymers,Historical r10 polymer retrieval bank,EB.jsonl,Pinned historical retrieval bank,e7ceb9e4cb65a2df0d546a801fea823737740f47382ec237ebf75a7d832b38c2
+27,CORPUS-022,Homopolymers,Historical r10 polymer retrieval bank,H2.jsonl,Pinned historical retrieval bank,5ba4fbda84fe15dc815518667cf04d6a68c48ff74dd529f8981449275e9cb3c4
+28,CORPUS-023,Homopolymers,Historical r10 polymer retrieval bank,O2.jsonl,Pinned historical retrieval bank,50828ae19d0c2d82418bb83512e09c23908f14c291f65b6092e5146ec1a71499
+29,CORPUS-024,Homopolymers,Historical r10 polymer retrieval bank,RI.jsonl,Pinned historical retrieval bank,e66c16d89e3e5104d74cfe84b28b7852cc316f2ae4afcc2653807f041f1f2f7e
+30,CORPUS-025,Homopolymers,Historical r10 polymer retrieval bank,TS.jsonl,Pinned historical retrieval bank,455082aae4b02c626ad84a781e6268acdde1f04e83755b535a3e3404dbdccffe
+31,CORPUS-026,Homopolymers,Historical r10 polymer retrieval bank,Tg.jsonl,Pinned historical retrieval bank,1f8985259c0ec025152d7c6b2d43c59227ce07de22e5817591d200c79f5e565a
+32,CORPUS-031,Alloys,Matbench Steels,matbench_steels.json.gz,Pinned public training pool,473bc4957b2ea5e6465aef84bc29bb48ac34db27d69ea4ec5f508745c6fae252
+33,CORPUS-043,Alloys,Grouped Alloy public benchmark pool,MEASUREMENTS.jsonl,Pinned public training/validation split,a977e28d9cddc06527f2ecbd4b26407960b3fa32722bccecce14d6201b1dbba5
+34,CORPUS-017,Alloys,Grouped Alloy public benchmark pool,PUBLIC_TRAINING.jsonl,Pinned public training/validation split,87b7cf6fd63d983cd380894cc94f2a55d33c2fa3cdf020853ed75cae46bb15bd
+35,MPEA_raw_precutoff,Alloys,Borg et al. (2020) MPEA,MPEA_dataset.csv,Pinned public reference & training pool,c5504d93fd324d1be26cf814d0694ee9ee95578d68a0b38aba6813b939fa2c5d
+36,CORPUS-011,Homopolymers,Refractive index 2023 polymer dataset,nd2023_forpub2.csv,Pinned public training pool,a76cc3cdcdd6852a618d45517a62da897365ab0d10c50810ccf7228b2f124f4f
+37,CORPUS-041,Homopolymers,PolyGraphMT experimental dataset,polygraphmt_RHO_EXP.csv,Pinned public training pool,a4805460f92045606e7973c572608530a31e57bb2dc8c9e0baaa83b36b99edc7
+38,CORPUS-009,Homopolymers,PolyGraphMT experimental dataset,polygraphmt_TM_EXP.csv,Pinned public training pool,930825bdf3e094b366369612d79249e8fc9e778d23120975b5e5d80d55556156
+39,CORPUS-010,Homopolymers,SimPoly experimental dataset,simpoly_experiment_data.csv,Pinned public training pool,cecd12b4044a2cf57c137ed037ed3cda120bbe7502ba1f757bcc5931947cdfb6
+40,r26_A_Elongation,Alloys,Shared r26 split (Alloy),A_Elongation.json,Pinned public training/validation split,a81e287cbc2f083e9f4fee2d6aefe86ac59c573771a32aa842689b2c1b4ebb21
+41,r26_A_HV,Alloys,Shared r26 split (Alloy),A_HV.json,Pinned public training/validation split,e2657c8808217d7ef9cce7e05f7a8254c2b0ba746c2daf3632fbaa7f3502aa72
+42,r26_A_UTS,Alloys,Shared r26 split (Alloy),A_UTS.json,Pinned public training/validation split,e46d619249fae93dfc2d8c9340dabfc900867fa02aef312e4d9c96cde9c65f0f
+43,r26_A_YS,Alloys,Shared r26 split (Alloy),A_YS.json,Pinned public training/validation split,8fe877e31b181def6d3745d37ede8fd34bd33b7c8ea6be585d6fa91e8ef08f63
+44,r26_P_Density_exp,Homopolymers,Shared r26 split (Polymer),P_Density_exp.json,Pinned public training/validation split,50e652fb415de63b1c214e0a7384fd0241951ca41b31ae87b3c56200c86cb07d
+45,r26_P_EPS,Homopolymers,Shared r26 split (Polymer),P_EPS.json,Pinned public training/validation split,fadb23f571b5ab87a61eb2782dd8df040f7617e0311fdfba26670ba299a202ad
+46,r26_P_Eat,Homopolymers,Shared r26 split (Polymer),P_Eat.json,Pinned public training/validation split,5ae6a3043fcdac5d45e7e0d62888e21602a9a0c61d977ee6f7baa9758d1f741e
+47,r26_P_Eea,Homopolymers,Shared r26 split (Polymer),P_Eea.json,Pinned public training/validation split,dfe3e9f011cdef5da144048bb90d85fbe6dd03e7215983bdc0567a152f5107b8
+48,r26_P_Egb,Homopolymers,Shared r26 split (Polymer),P_Egb.json,Pinned public training/validation split,eeb20b2e59fd70a412c20c2031333213e6751385c31ab47f145130f398d8e711
+49,r26_P_Egc,Homopolymers,Shared r26 split (Polymer),P_Egc.json,Pinned public training/validation split,dafea6d468a3a366e278ccaf9c06ac9ceeda8423e3f468e54652e7be338413c3
+50,r26_P_Ei,Homopolymers,Shared r26 split (Polymer),P_Ei.json,Pinned public training/validation split,2f1854e81b363065f7197831290ce6333c5747f273755cf06ff768d75af0bfde
+51,r26_P_Nc,Homopolymers,Shared r26 split (Polymer),P_Nc.json,Pinned public training/validation split,c567a4db693cbc7739b67dab8bc9821a82fa2e25aa4ed57f39bcfe641e4544a7
+52,r26_P_Tg,Homopolymers,Shared r26 split (Polymer),P_Tg.json,Pinned public training/validation split,71f9120bcb1c76d3c2a6e8d5321eb449045609c561b6ca75054a86ad3074c459
+53,r26_P_Tm,Homopolymers,Shared r26 split (Polymer),P_Tm.json,Pinned public training/validation split,fcefd470bd676b970e6833d2f34c70c92b3772201b7b36431c8f1783388d0180
+54,r26_P_Xc,Homopolymers,Shared r26 split (Polymer),P_Xc.json,Pinned public training/validation split,187b95d61d2dfb3aa553691c26ef3f38d5992be44e8ecd7462451b363a26232d
+55,r26_P_nD_exp,Homopolymers,Shared r26 split (Polymer),P_nD_exp.json,Pinned public training/validation split,b05476cf5ec0f656f5f8ced1964700e215993166708d7288db3f550756cd6c07

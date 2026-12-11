@@ -1,0 +1,1103 @@
+journal_key,journal_name,decision,discovery_dois_stream_b,passed_date_stream_b,pending_date_stream_b,excluded_date_stream_b,body_attempted_stream_b,body_verified_stream_b,retrieval_rate_on_date_passed
+0001-6837,Acta Poloniae Pharmaceutica - Drug Research,included_base,0,0,0,0,0,0,
+0001-7019,Acta Stomatologica Croatica,included_extension_ge50,1,1,0,0,1,1,1.0
+0002-9645,American Journal of Veterinary Research,excluded_below_50,1,1,0,0,1,0,0.0
+0009-4293,CHIMIA International Journal for Chemistry,included_base,0,0,0,0,0,0,
+0012-6772,Drvna industrija,included_base,0,0,0,0,0,0,
+0015-5586,Folia Histochemica et Cytobiologica,excluded_below_50,1,1,0,0,1,0,0.0
+0016-7169,,included_base,0,0,0,0,0,0,
+0019-5103,Indian Journal of Chemistry,included_base,2,2,0,0,2,2,1.0
+0020-6539,International Dental Journal,pending_date_or_retrieval,3,2,1,0,1,1,0.5
+0021-9193,Journal of Bacteriology,included_base,0,0,0,0,0,0,
+0021-9258,Journal of Biological Chemistry,included_base,6,4,1,1,4,3,0.75
+0022-0302,Journal of Dairy Science,excluded_below_50,2,2,0,0,2,0,0.0
+0022-2275,Journal of Lipid Research,included_extension_ge50,2,2,0,0,2,1,0.5
+0022-538X,Journal of Virology,included_extension_ge50,1,1,0,0,1,1,1.0
+0022-9830,Kemija u industriji,included_base,0,0,0,0,0,0,
+0023-6438,LWT,pending_date_or_retrieval,2,1,1,0,1,0,0.0
+0025-7974,Medicine,included_extension_ge50,1,1,0,0,1,1,1.0
+0029-5922,,included_base,0,0,0,0,0,0,
+0032-2725,Polimery,included_base,0,0,0,0,0,0,
+0032-5791,Poultry Science,included_base,0,0,0,0,0,0,
+0036-8709,,included_base,0,0,0,0,0,0,
+0039-2472,Strojnícky časopis/Journal of Mechanical Engineering,included_base,0,0,0,0,0,0,
+0043-1397,Water Resources Research,excluded_below_50,1,1,0,0,1,0,0.0
+0075-0530,IRAQI JOURNAL OF AGRICULTURAL SCIENCES,included_base,0,0,0,0,0,0,
+0079-4252,Postępy Mikrobiologii - Advancements of Microbiology,included_base,0,0,0,0,0,0,
+0084-5353,Journal of Cancer Research and Clinical Oncology,included_extension_ge50,1,1,0,0,1,1,1.0
+0099-2240,Applied and Environmental Microbiology,included_base,2,1,0,1,1,1,1.0
+0100-4670,Eclética Química,included_base,0,0,0,0,0,0,
+0102-7352,VETOR - Revista de Ciências Exatas e Engenharias,included_base,0,0,0,0,0,0,
+0126-1568,Atom Indonesia,included_base,1,1,0,0,1,1,1.0
+0133-0276,Hungarian Journal of Industry and Chemistry,included_base,0,0,0,0,0,0,
+0142-9418,Polymer Testing,excluded_below_50,2,1,0,1,1,0,0.0
+0144-8463,Bioscience Reports,excluded_no_eligible_target,1,0,0,1,0,0,
+0146-0404,Investigative Ophthalmology & Visual Science,included_base,2,2,0,0,2,2,1.0
+0147-6513,Ecotoxicology and Environmental Safety,excluded_below_50,1,1,0,0,1,0,0.0
+0175-7598,Applied Microbiology and Biotechnology,included_base,0,0,0,0,0,0,
+0201-8470,The Ukrainian Biochemical Journal,excluded_below_50,1,1,0,0,1,0,0.0
+0204-8043,Folia Medica,included_base,0,0,0,0,0,0,
+0208-6425,Chemical and Process Engineering New Frontiers,included_base,1,1,0,0,1,1,1.0
+0209-3324,Scientific Journal of Silesian University of Technology Series Transport,included_base,0,0,0,0,0,0,
+0216-504X,,included_base,0,0,0,0,0,0,
+0218-2203,,included_base,0,0,0,0,0,0,
+0236-8722,International Agrophysics,included_base,0,0,0,0,0,0,
+0237-028X,ACTA IMEKO,included_base,0,0,0,0,0,0,
+0239-7528,Bulletin of the Polish Academy of Sciences Technical Sciences,included_base,0,0,0,0,0,0,
+0253-8318,Pakistan Veterinary Journal,included_base,0,0,0,0,0,0,
+0253-9950,He huaxue yu fangshe huaxue,pending_date_or_retrieval,1,0,1,0,0,0,
+0254-7821,Mehran University Research Journal of Engineering and Technology,excluded_below_50,1,1,0,0,1,0,0.0
+0257-8212,European Oral Research,included_base,0,0,0,0,0,0,
+0261-4189,The EMBO Journal,included_base,0,0,0,0,0,0,
+0264-1275,Materials & Design,pending_date_or_retrieval,6,1,5,0,1,0,0.0
+0265-6736,International Journal of Hyperthermia,excluded_below_50,1,1,0,0,1,0,0.0
+0273-1223,Water Science & Technology,excluded_below_50,1,1,0,0,1,0,0.0
+0300-3604,Photosynthetica,included_base,0,0,0,0,0,0,
+0305-1048,Nucleic Acids Research,included_extension_ge50,5,4,0,1,4,4,1.0
+0324-5853,Periodica Polytechnica Chemical Engineering,included_base,0,0,0,0,0,0,
+0324-6051,Periodica Polytechnica Mechanical Engineering,included_base,0,0,0,0,0,0,
+0331-8443,Nigerian Journal of Technology,included_base,0,0,0,0,0,0,
+0351-3386,,included_base,0,0,0,0,0,0,
+0351-9465,Zastita materijala,included_base,1,1,0,0,1,1,1.0
+0354-2025,Facta Universitatis Series Mechanical Engineering,included_base,0,0,0,0,0,0,
+0370-3908,Revista de la Academia Colombiana de Ciencias Exactas Físicas y Naturales,included_base,0,0,0,0,0,0,
+0385-1559,Journal of Pesticide Science,included_extension_ge50,1,1,0,0,1,1,1.0
+0392-9078,Journal of Experimental & Clinical Cancer Research,included_base,0,0,0,0,0,0,
+0428-0296,Pharmacia,included_base,0,0,0,0,0,0,
+0453-8307,,included_base,0,0,0,0,0,0,
+0509-6669,Transactions of the Institute of Aviation,included_base,0,0,0,0,0,0,
+0543-5846,Metalurgija,included_base,0,0,0,0,0,0,
+0587-4246,Acta Physica Polonica A,included_base,0,0,0,0,0,0,
+0716-9760,Biological Research,included_base,0,0,0,0,0,0,
+0852-4777,Urania Jurnal Ilmiah Daur Bahan Bakar Nuklir,included_base,0,0,0,0,0,0,
+0860-7052,Archives of Metallurgy and Materials,included_base,0,0,0,0,0,0,
+0866-7675,Dong Thap University Journal of Science,included_base,0,0,0,0,0,0,
+0867-888X,Engineering Transactions,included_base,0,0,0,0,0,0,
+0868-3166,Communications in Physics,included_base,2,2,0,0,2,2,1.0
+0886-3067,,included_base,0,0,0,0,0,0,
+0909-0495,Journal of Synchrotron Radiation,included_base,0,0,0,0,0,0,
+0916-8818,Journal of Reproduction and Development,included_base,0,0,0,0,0,0,
+0918-6158,Biological and Pharmaceutical Bulletin,excluded_no_eligible_target,1,0,0,1,0,0,
+0926-6690,Industrial Crops and Products,pending_date_or_retrieval,1,0,1,0,0,0,
+0928-0987,European Journal of Pharmaceutical Sciences,pending_date_or_retrieval,3,3,0,0,2,1,0.3333333333333333
+0935-1221,,included_base,0,0,0,0,0,0,
+0939-3889,,included_base,0,0,0,0,0,0,
+0949-2321,European journal of medical research,included_extension_ge50,1,1,0,0,1,1,1.0
+0950-0839,Philosophical Magazine Letters,included_base,0,0,0,0,0,0,
+0957-4530,Journal of Materials Science Materials in Medicine,included_base,1,1,0,0,1,1,1.0
+0967-3911,Polymers and Polymer Composites,included_base,0,0,0,0,0,0,
+0971-0426,Indian Journal of Fibre & Textile Research,included_base,0,0,0,0,0,0,
+0972-4052,,included_base,0,0,0,0,0,0,
+0972-6268,Nature Environment and Pollution Technology,included_base,0,0,0,0,0,0,
+0972-8988,Veterinary World,included_base,0,0,0,0,0,0,
+0973-709X,JOURNAL OF CLINICAL AND DIAGNOSTIC RESEARCH,included_base,1,1,0,0,1,1,1.0
+0973-7200,Journal of Pharmaceutical Research,included_base,0,0,0,0,0,0,
+0973-8975,JOURNAL OF MECHANICS OF CONTINUA AND MATHEMATICAL SCIENCES,included_base,0,0,0,0,0,0,
+0976-2094,,included_base,0,0,0,0,0,0,
+0976-6685,International journal of biological and medical research,included_base,0,0,0,0,0,0,
+1000-1255,合成橡胶工业,pending_date_or_retrieval,1,0,1,0,0,0,
+1000-8241,Oil & Gas Storage and Transportation,included_base,0,0,0,0,0,0,
+1001-6325,Basic medical sciences and clinics,pending_date_or_retrieval,2,0,2,0,0,0,
+1002-0306,Science and Technology of Food Industry,included_extension_ge50,2,2,0,0,2,2,1.0
+1002-4026,Shandong kexue,excluded_no_eligible_target,1,0,0,1,0,0,
+1002-6630,食品科学,included_extension_ge50,3,3,0,0,2,2,0.6666666666666666
+1003-5788,Food and Machinery,pending_date_or_retrieval,1,0,1,0,0,0,
+1006-396X,Journal of Petrochemical Universities,included_extension_ge50,1,1,0,0,1,1,1.0
+1007-4252,,included_base,0,0,0,0,0,0,
+1011-3924,Bulletin of the Chemical Society of Ethiopia,excluded_below_50,2,2,0,0,2,0,0.0
+1011-601X,Pakistan Journal of Pharmaceutical Sciences,included_base,0,0,0,0,0,0,
+1015-8987,,included_base,0,0,0,0,0,0,
+1018-3639,Journal of King Saud University - Engineering Sciences,included_base,0,0,0,0,0,0,
+1021-9986,نشریه شیمی و مهندسی شیمی ایران,included_base,0,0,0,0,0,0,
+1024-5332,Hematology,excluded_below_50,1,1,0,0,1,0,0.0
+1026-9185,South African Journal of Chemical Engineering,pending_date_or_retrieval,1,0,1,0,0,0,
+1029-8479,Journal of High Energy Physics,included_base,0,0,0,0,0,0,
+1043-6618,Pharmacological Research,excluded_below_50,2,1,0,1,1,0,0.0
+1071-7544,Drug Delivery,included_base,0,0,0,0,0,0,
+1083-3668,Journal of Biomedical Optics,included_base,10,6,0,4,6,6,1.0
+1094-4087,Optics Express,excluded_below_50,10,8,0,2,8,0,0.0
+1099-4300,Entropy,included_base,0,0,0,0,0,0,
+1110-0168,Alexandria Engineering Journal,pending_date_or_retrieval,1,0,1,0,0,0,
+1110-0591,Bulletin of the National Research Centre/Bulletin of the National Research Center,included_base,0,0,0,0,0,0,
+1110-1903,Journal of Engineering and Applied Science,included_base,0,0,0,0,0,0,
+1120-0391,,included_base,0,0,0,0,0,0,
+1120-1770,,included_base,0,0,0,0,0,0,
+1151-0285,,included_base,0,0,0,0,0,0,
+1174-5886,,included_base,0,0,0,0,0,0,
+1176-9114,International Journal of Nanomedicine,included_base,7,5,0,2,5,5,1.0
+1177-5467,Clinical ophthalmology,included_base,0,0,0,0,0,0,
+1177-8881,Drug Design Development and Therapy,included_base,1,1,0,0,1,1,1.0
+1177-8903,Nanotechnology Science and Applications,included_base,0,0,0,0,0,0,
+1178-7015,Clinical Cosmetic and Investigational Dermatology,included_base,0,0,0,0,0,0,
+1179-1470,Medical Devices Evidence and Research,included_base,0,0,0,0,0,0,
+1195-9479,Canadian Journal of Urology,included_extension_ge50,1,1,0,0,1,1,1.0
+1210-2709,Acta Polytechnica,included_base,0,0,0,0,0,0,
+1210-3896,Slovak Journal of Civil Engineering,included_base,0,0,0,0,0,0,
+1210-4027,Stavební obzor,included_base,0,0,0,0,0,0,
+1224-7154,Studia Universitatis Babeș-Bolyai Chemia,included_base,0,0,0,0,0,0,
+1225-0767,,included_base,0,0,0,0,0,0,
+1225-6773,Han-guk hyeonmigyeong hakoeji/Applied microscopy,included_base,0,0,0,0,0,0,
+1225-9071,Journal of the Korean Society for Precision Engineering,included_base,0,0,0,0,0,0,
+1226-4849,Journal of pharmacopuncture,included_extension_ge50,1,1,0,0,1,1,1.0
+1226-8453,Journal of Ginseng Research,included_extension_ge50,1,1,0,0,1,1,1.0
+1230-0322,Polish Journal of Food and Nutrition Sciences,included_base,0,0,0,0,0,0,
+1233-2585,Polish Maritime Research,included_base,0,0,0,0,0,0,
+1252-607X,,included_base,0,0,0,0,0,0,
+1300-0101,TURKISH JOURNAL OF PHYSICS,excluded_below_50,1,1,0,0,1,0,0.0
+1300-0152,TURKISH JOURNAL OF BIOLOGY,included_base,2,2,0,0,2,2,1.0
+1300-0527,TURKISH JOURNAL OF CHEMISTRY,included_extension_ge50,3,3,0,0,3,3,1.0
+1300-1949,Cumhuriyet Science Journal,excluded_below_50,3,3,0,0,3,0,0.0
+1301-045X,Eskişehir Osmangazi Üniversitesi mühendislik ve mimarlık fakültesi dergisi :/Osmangazi Üniversitesi Mühendislik-Mimarlık Fakültesi dergisi,excluded_below_50,1,1,0,0,1,0,0.0
+1301-4048,Sakarya University Journal of Science,excluded_below_50,1,1,0,0,1,0,0.0
+1304-7205,Sigma Journal of Engineering and Natural Sciences – Sigma Mühendislik ve Fen Bilimleri Dergisi,included_base,0,0,0,0,0,0,
+1311-8668,Ecological Engineering and Environment Protection,included_base,0,0,0,0,0,0,
+1318-0207,Acta chimica slovenica,included_base,2,2,0,0,2,2,1.0
+1319-0164,Saudi Pharmaceutical Journal,included_base,0,0,0,0,0,0,
+1319-6103,Journal of Saudi Chemical Society,included_base,5,5,0,0,5,5,1.0
+1330-1365,International Journal for Engineering Modelling,included_base,0,0,0,0,0,0,
+1332-0718,,included_base,0,0,0,0,0,0,
+1335-1532,,included_base,0,0,0,0,0,0,
+1336-5835,Civil and Environmental Engineering,included_base,0,0,0,0,0,0,
+1336-8672,Journal of Food and Nutrition Research,excluded_below_50,1,1,0,0,1,0,0.0
+1344-3542,Electrochemistry,excluded_below_50,1,1,0,0,1,0,0.0
+1348-0391,e-Journal of Surface Science and Nanotechnology,excluded_below_50,1,1,0,0,1,0,0.0
+1350-4177,Ultrasonics Sonochemistry,included_base,2,2,0,0,2,2,1.0
+1385-772X,Designed Monomers & Polymers,included_base,0,0,0,0,0,0,
+1388-2481,Electrochemistry Communications,included_extension_ge50,2,2,0,0,2,2,1.0
+1390-5384,ACI Avances en Ciencias e Ingenierías,included_base,0,0,0,0,0,0,
+1392-1207,Mechanika,included_base,0,0,0,0,0,0,
+1392-1320,Materials Science,included_base,0,0,0,0,0,0,
+1410-2331,SINERGI,included_base,0,0,0,0,0,0,
+1411-4348,Media Mesin Majalah Teknik Mesin,included_base,0,0,0,0,0,0,
+1411-8289,Jurnal Elektronika dan Telekomunikasi,included_base,0,0,0,0,0,0,
+1412-114X,Logic Jurnal Rancang Bangun dan Teknologi,included_base,0,0,0,0,0,0,
+1414-3984,Revista Engenharia na Agricultura - REVENG,included_base,0,0,0,0,0,0,
+1420-3049,Molecules,included_base,63,50,1,12,50,50,1.0
+1422-8599,Molbank,included_extension_ge50,1,1,0,0,1,1,1.0
+1424-8220,Sensors,included_base,13,11,0,2,11,11,1.0
+1424-8247,Pharmaceuticals,included_base,8,5,0,3,5,5,1.0
+1425-8153,Cellular & Molecular Biology Letters,included_extension_ge50,1,1,0,0,1,1,1.0
+1435-0211,Journal of Wood Science,included_base,0,0,0,0,0,0,
+1435-4934,e-Journal of Nondestructive Testing,included_base,0,0,0,0,0,0,
+1438-7492,Macromolecular Materials and Engineering,excluded_below_50,1,1,0,0,1,0,0.0
+1443-9255,,included_base,0,0,0,0,0,0,
+1451-3749,Integritet i vek konstrukcija,included_base,0,0,0,0,0,0,
+1467-3037,Current Issues in Molecular Biology,included_base,2,2,0,0,2,2,1.0
+1468-6996,Science and Technology of Advanced Materials,included_base,1,1,0,0,1,1,1.0
+1471-2180,BMC Microbiology,included_base,1,1,0,0,1,1,1.0
+1471-2229,,included_base,0,0,0,0,0,0,
+1471-2334,BMC Infectious Diseases,included_extension_ge50,1,1,0,0,1,1,1.0
+1471-2407,BMC Cancer,included_extension_ge50,1,1,0,0,1,1,1.0
+1471-2415,,included_base,0,0,0,0,0,0,
+1471-2474,BMC Musculoskeletal Disorders,included_base,0,0,0,0,0,0,
+1472-6750,BMC Biotechnology,included_base,0,0,0,0,0,0,
+1472-6831,BMC Oral Health,included_base,9,8,0,1,8,8,1.0
+1473-9542,Human Genomics,included_base,0,0,0,0,0,0,
+1475-2859,Microbial Cell Factories,included_base,0,0,0,0,0,0,
+1475-2867,,included_base,0,0,0,0,0,0,
+1475-6366,Journal of Enzyme Inhibition and Medicinal Chemistry,included_base,1,1,0,0,1,1,1.0
+1475-925X,BioMedical Engineering OnLine,included_base,0,0,0,0,0,0,
+1477-3155,Journal of Nanobiotechnology,included_base,7,7,0,0,7,7,1.0
+1477-7819,World Journal of Surgical Oncology,excluded_no_eligible_target,1,0,0,1,0,0,
+1478-6354,Arthritis Research & Therapy,included_extension_ge50,1,1,0,0,1,1,1.0
+1479-5876,Journal of Translational Medicine,included_base,1,1,0,0,1,1,1.0
+1513-7368,Asian Pacific Journal of Cancer Prevention,included_extension_ge50,1,1,0,0,1,1,1.0
+1526-9914,Journal of Applied Clinical Medical Physics,included_base,0,0,0,0,0,0,
+1535-3508,Molecular Imaging,excluded_no_eligible_target,1,0,0,1,0,0,
+1544-9173,PLoS Biology,included_base,0,0,0,0,0,0,
+1551-7004,ARKIVOC,included_base,1,1,0,0,1,1,1.0
+1553-734X,PLoS Computational Biology,included_base,2,1,0,1,1,1,1.0
+1553-7366,PLoS Pathogens,included_base,2,2,0,0,2,2,1.0
+1553-7390,PLoS Genetics,included_base,0,0,0,0,0,0,
+1560-8034,Semiconductor Physics Quantum Electronics & Optoelectronics,included_base,1,1,0,0,1,0,0.0
+1560-9278,Vestnik MGTU,included_base,0,0,0,0,0,0,
+1572-1000,Photodiagnosis and Photodynamic Therapy,excluded_below_50,4,3,0,1,3,0,0.0
+1582-1838,Journal of Cellular and Molecular Medicine,included_base,0,0,0,0,0,0,
+1595-403X,SRA - Physical Sciences,included_base,0,0,0,0,0,0,
+1598-0316,Journal of Information Display,included_base,1,1,0,0,1,1,1.0
+1598-4478,Journal of dental hygiene science,included_base,0,0,0,0,0,0,
+1598-9429,Journal of Animal Science and Technology,included_base,1,1,0,0,1,1,1.0
+1606-867X,Конденсированные среды и межфазные границы,included_extension_ge50,1,1,0,0,1,1,1.0
+1606-8947,University of Aden Journal of Natural and Applied Sciences,included_base,0,0,0,0,0,0,
+1607-324X,Condensed Matter Physics,included_base,0,0,0,0,0,0,
+1607-6885,New Materials and Technologies in Metallurgy and Mechanical Engineering,included_base,0,0,0,0,0,0,
+1609-4042,Ibn AL- Haitham Journal For Pure and Applied Science,included_base,0,0,0,0,0,0,
+1631-0748,Comptes Rendus Chimie,included_base,1,1,0,0,1,1,1.0
+1644-387X,Dental and Medical Problems,included_base,0,0,0,0,0,0,
+1658-077X,,included_base,0,0,0,0,0,0,
+1658-4740,,included_base,0,0,0,0,0,0,
+1658-8185,Journal of Umm Al-Qura University for Applied Sciences,included_base,1,1,0,0,1,1,1.0
+1660-3397,Marine Drugs,included_base,1,1,0,0,1,1,1.0
+1662-453X,Frontiers in Neuroscience,included_extension_ge50,2,1,0,1,1,1,1.0
+1662-5102,Frontiers in Cellular Neuroscience,included_extension_ge50,1,1,0,0,1,1,1.0
+1663-9812,Frontiers in Pharmacology,included_base,7,4,0,3,4,4,1.0
+1664-042X,Frontiers in Physiology,included_base,1,0,0,1,0,0,
+1664-302X,Frontiers in Microbiology,included_base,6,4,0,2,4,4,1.0
+1664-3224,Frontiers in Immunology,included_base,5,4,0,1,4,4,1.0
+1664-462X,Frontiers in Plant Science,included_base,4,2,0,2,2,2,1.0
+1672-9145,Acta Biochimica et Biophysica Sinica,included_extension_ge50,1,1,0,0,1,1,1.0
+1674-2818,International Journal of Oral Science,included_base,0,0,0,0,0,0,
+1677-3217,Brazilian journal of oral sciences/Brazilian Journal of Oral Sciences,included_base,0,0,0,0,0,0,
+1678-2046,Brazilian Dental Science,included_base,0,0,0,0,0,0,
+1680-7316,Atmospheric chemistry and physics,included_base,3,2,0,1,2,2,1.0
+1681-6900,Engineering and Technology Journal,excluded_below_50,1,1,0,0,1,0,0.0
+1681-715X,Pakistan Journal of Medical Sciences,included_base,1,1,0,0,1,1,1.0
+1682-1750,"The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",included_base,0,0,0,0,0,0,
+1683-2981,Endodontics Today,included_base,0,0,0,0,0,0,
+1683-3597,Iraqi Journal of Pharmaceutical Sciences,included_base,0,0,0,0,0,0,
+1686-5456,Environment and Natural Resources Journal,included_base,0,0,0,0,0,0,
+1687-157X,Journal of Genetic Engineering and Biotechnology,included_base,0,0,0,0,0,0,
+1687-8507,Journal of Radiation Research and Applied Sciences,pending_date_or_retrieval,1,0,1,0,0,0,
+1692-8261,,included_base,0,0,0,0,0,0,
+1696-7348,Aposta,included_base,0,0,0,0,0,0,
+1722-6899,Journal of Applied Biomaterials & Functional Materials,excluded_no_eligible_target,1,0,0,1,0,0,
+1723-7785,Progress in Orthodontics,included_base,0,0,0,0,0,0,
+1726-4073,Journal of Engineering,included_base,0,0,0,0,0,0,
+1726-4170,Biogeosciences,excluded_no_eligible_target,1,0,0,1,0,0,
+1727-2114,An-Najah University Journal for Research - A (Natural Sciences),included_base,0,0,0,0,0,0,
+1727-7337,Aerospace technic and technology,included_base,0,0,0,0,0,0,
+1729-4428,Physics and Chemistry of Solid State,included_base,0,0,0,0,0,0,
+1731-5530,Polish Journal of Cardio-Thoracic Surgery,excluded_no_eligible_target,1,0,0,1,0,0,
+1734-4492,International Journal of Applied Mechanics and Engineering,included_base,0,0,0,0,0,0,
+1735-3572,Journal of Applied Fluid Mechanics,included_base,0,0,0,0,0,0,
+1735-403X,Pharmaceutical Sciences,included_extension_ge50,1,1,0,0,1,1,1.0
+1735-4161,,included_base,0,0,0,0,0,0,
+1735-7179,Journal of arthropod-borne diseases,included_base,0,0,0,0,0,0,
+1738-3544,Korean Journal of Clinical Laboratory Science,included_base,0,0,0,0,0,0,
+1738-5733,Nuclear Engineering and Technology,pending_date_or_retrieval,1,0,1,0,0,0,
+1742-2094,Journal of Neuroinflammation,included_base,0,0,0,0,0,0,
+1743-8977,,included_base,0,0,0,0,0,0,
+1744-4292,Molecular Systems Biology,excluded_no_eligible_target,1,0,0,1,0,0,
+1744-9561,,included_base,0,0,0,0,0,0,
+1746-4811,Plant Methods,included_base,1,1,0,0,1,1,1.0
+1746-6148,BMC Veterinary Research,included_base,1,1,0,0,1,1,1.0
+1747-5198,,included_base,0,0,0,0,0,0,
+1749-8546,Chinese Medicine,included_base,0,0,0,0,0,0,
+1751-7915,Microbial Biotechnology,included_base,1,1,0,0,1,1,1.0
+1754-1611,Journal of Biological Engineering,included_base,1,1,0,0,1,1,1.0
+1757-2215,Journal of Ovarian Research,excluded_no_eligible_target,1,0,0,1,0,0,
+1758-2946,Journal of Cheminformatics,included_base,0,0,0,0,0,0,
+1758-9193,Alzheimer s Research & Therapy,included_extension_ge50,2,2,0,0,2,2,1.0
+1759-7706,Thoracic Cancer,included_base,0,0,0,0,0,0,
+1793-7205,Journal of Innovative Optical Health Sciences,included_base,1,1,0,0,1,0,0.0
+1800-279X,Ruhuna Journal of Science,included_base,0,0,0,0,0,0,
+1802-2308,Advances in Military Technology,included_base,0,0,0,0,0,0,
+1806-2563,Acta Scientiarum. Technology/Acta scientiarum. Technology,included_base,0,0,0,0,0,0,
+1808-2793,Scientia Plena,included_base,0,0,0,0,0,0,
+1808-4524,Revista Brasileira de Ciências Ambientais,included_base,0,0,0,0,0,0,
+1812-156X,Medical Journal of Babylon,excluded_no_eligible_target,1,0,0,1,0,0,
+1813-162X,Tikrit Journal of Engineering Sciences,included_base,0,0,0,0,0,0,
+1813-8225,Omsk Scientific Bulletin,included_base,0,0,0,0,0,0,
+1815-0993,Al Mustansiriyah Journal of Pharmaceutical Sciences,included_base,0,0,0,0,0,0,
+1815-1140,Journal of Biotechnology Research Center,included_base,0,0,0,0,0,0,
+1817-3020,Izvestiya of Saratov University Physics,included_base,2,2,0,0,2,2,1.0
+1818-0876,Asian Journal of Pharmaceutical Sciences,included_base,2,1,0,1,1,1,1.0
+1818-1171,Al-Khwarizmi Engineering Journal,included_base,0,0,0,0,0,0,
+1818-653X,Journal of Techniques,included_base,0,0,0,0,0,0,
+1819-2076,Iraqi journal of mechanical and material engineering,included_base,0,0,0,0,0,0,
+1823-6782,ASM Science Journal,included_base,0,0,0,0,0,0,
+1826-8838,Journal of Biological Research - Bollettino della Società Italiana di Biologia Sperimentale,excluded_below_50,3,3,0,0,3,0,0.0
+1838-7640,Theranostics,included_base,3,2,0,1,2,2,1.0
+1842-3582,Digest Journal of Nanomaterials and Biostructures,included_base,2,2,0,0,2,2,1.0
+1843-0805,Romanian Journal of Stomatology,included_base,0,0,0,0,0,0,
+1846-6168,Tehnički glasnik,included_base,0,0,0,0,0,0,
+1847-9286,Journal of Electrochemical Science and Engineering,included_base,1,1,0,0,1,1,1.0
+1857-1727,Chemistry Journal of Moldova,included_extension_ge50,1,1,0,0,1,1,1.0
+1857-5552,Macedonian Journal of Chemistry and Chemical Engineering,included_base,0,0,0,0,0,0,
+1858-411X,Otopro,included_base,0,0,0,0,0,0,
+1859-1531,The University of Danang - Journal of Science and Technology,included_base,0,0,0,0,0,0,
+1859-2244,Journal of Advanced Engineering and Computation,included_base,0,0,0,0,0,0,
+1860-5397,Beilstein Journal of Organic Chemistry,included_base,1,1,0,0,1,1,1.0
+1867-1381,Atmospheric measurement techniques,included_base,0,0,0,0,0,0,
+1869-9529,,included_base,0,0,0,0,0,0,
+1873-7234,Comptes Rendus Mécanique,included_base,0,0,0,0,0,0,
+1880-4276,Journal of Arrhythmia,included_base,0,0,0,0,0,0,
+1882-0778,Applied Physics Express,included_extension_ge50,1,1,0,0,1,1,1.0
+1884-4049,NPG Asia Materials,included_base,1,0,0,1,0,0,
+1895-3735,,included_base,0,0,0,0,0,0,
+1895-7595,Journal of Machine Engineering,included_base,0,0,0,0,0,0,
+1897-3310,Archives of Foundry Engineering,included_base,0,0,0,0,0,0,
+1932-6203,PLoS ONE,included_base,4,4,0,0,4,4,1.0
+1939-8425,,included_base,0,0,0,0,0,0,
+1942-0862,mAbs,included_base,0,0,0,0,0,0,
+1971-8993,Frattura ed Integrità Strutturale,included_base,1,1,0,0,1,1,1.0
+1974-9791,Chemical engineering transactions,included_base,0,0,0,0,0,0,
+1976-0485,International Journal of Concrete Structures and Materials,included_base,0,0,0,0,0,0,
+1976-6912,Asian Journal of Atmospheric Environment,included_base,0,0,0,0,0,0,
+1978-2993,BULLETIN OF CHEMICAL REACTION ENGINEERING AND CATALYSIS,included_base,1,0,0,1,0,0,
+1978-3051,Journal of Engineering and Technological Sciences,included_base,0,0,0,0,0,0,
+1984-6428,Orbital - The Electronic Journal of Chemistry,included_base,0,0,0,0,0,0,
+1986-8049,,included_base,0,0,0,0,0,0,
+1990-2573,Journal of the European Optical Society Rapid Publications,excluded_below_50,1,1,0,0,1,0,0.0
+1991-8615,Вестник Самарского государственного технического университета Серия Физико-математические науки,included_base,0,0,0,0,0,0,
+1991-8941,Journal of university of Anbar for pure science,included_base,0,0,0,0,0,0,
+1992-5980,,included_base,0,0,0,0,0,0,
+1993-8985,Journal of the Russian Universities Radioelectronics,included_base,0,0,0,0,0,0,
+1994-0416,The Cryosphere,included_base,0,0,0,0,0,0,
+1995-8226,Petroleum Science,excluded_below_50,1,1,0,0,1,0,0.0
+1996-1073,Energies,included_base,4,3,0,1,3,3,1.0
+1996-918X,Pakistan Journal of Analytical & Environmental Chemistry,included_base,0,0,0,0,0,0,
+1998-0000,Nano Research,included_base,5,3,2,0,3,3,1.0
+1998-4456,,included_base,0,0,0,0,0,0,
+1998-9903,,included_base,0,0,0,0,0,0,
+1999-4915,Viruses,included_extension_ge50,2,1,0,1,1,1,1.0
+1999-4923,Pharmaceutics,included_base,11,7,0,4,7,7,1.0
+1999-8716,Diyala Journal of Engineering Sciences,included_base,0,0,0,0,0,0,
+2000-2297,Journal of Oral Microbiology,included_base,0,0,0,0,0,0,
+2001-0370,,included_base,0,0,0,0,0,0,
+2001-1326,Clinical and Translational Medicine,included_extension_ge50,2,1,0,1,1,1,1.0
+2001-3078,Journal of Extracellular Vesicles,included_base,1,0,0,1,0,0,
+2008-9244,Journal of nanostructure in chemistry,pending_date_or_retrieval,1,0,1,0,0,0,
+2010-1325,,included_base,0,0,0,0,0,0,
+2010-1368,Journal of Advanced Dielectrics,excluded_below_50,2,2,0,0,2,0,0.0
+2029-2252,,included_base,0,0,0,0,0,0,
+2029-283X,,included_base,0,0,0,0,0,0,
+2029-4638,Innovations in Publishing Printing and Multimedia Technologies,included_base,0,0,0,0,0,0,
+2032-9407,ICST Transactions on Scalable Information Systems,included_base,0,0,0,0,0,0,
+2032-944X,EAI Endorsed Transactions on Energy Web,included_base,0,0,0,0,0,0,
+2039-9898,EQA - International Journal of Environmental Quality,included_base,0,0,0,0,0,0,
+2041-1723,Nature Communications,included_base,54,37,0,17,37,37,1.0
+2041-4889,Cell Death and Disease,included_base,0,0,0,0,0,0,
+2041-6520,Chemical Science,included_base,116,83,0,33,83,83,1.0
+2045-2322,Scientific Reports,included_base,75,66,0,9,66,66,1.0
+2045-3701,Cell & Bioscience,excluded_no_eligible_target,1,0,0,1,0,0,
+2045-7758,Ecology and Evolution,included_base,0,0,0,0,0,0,
+2045-8118,Fluids and Barriers of the CNS,included_base,2,2,0,0,2,2,1.0
+2045-8827,MicrobiologyOpen,included_base,0,0,0,0,0,0,
+2046-1402,F1000Research,included_base,1,1,0,0,1,1,1.0
+2046-2069,RSC Advances,included_base,128,113,0,15,113,113,1.0
+2047-7538,Light Science & Applications,included_base,8,4,0,4,4,4,1.0
+2047-9158,Translational Neurodegeneration,included_base,0,0,0,0,0,0,
+2050-084X,eLife,included_base,8,0,3,5,0,0,
+2051-1426,Journal for ImmunoTherapy of Cancer,excluded_below_50,1,1,0,0,1,0,0.0
+2052-2525,IUCrJ,included_base,0,0,0,0,0,0,
+2052-3289,,included_base,0,0,0,0,0,0,
+2052-4463,Scientific Data,included_extension_ge50,1,1,0,0,1,1,1.0
+2053-1591,Materials Research Express,included_extension_ge50,3,3,0,0,3,3,1.0
+2053-714X,National Science Review,included_base,7,7,0,0,7,5,0.7142857142857143
+2054-5703,Royal Society Open Science,excluded_below_50,2,2,0,0,2,0,0.0
+2055-5008,npj Biofilms and Microbiomes,included_base,0,0,0,0,0,0,
+2055-7434,Microsystems & Nanoengineering,included_base,1,0,0,1,0,0,
+2056-306X,Zoological Letters,included_base,0,0,0,0,0,0,
+2056-3272,,included_base,0,0,0,0,0,0,
+2056-6387,npj Quantum Information,included_base,0,0,0,0,0,0,
+2056-6646,Global Challenges,included_base,0,0,0,0,0,0,
+2056-9890,Acta Crystallographica Section E Crystallographic Communications,included_base,0,0,0,0,0,0,
+2057-3960,npj Computational Materials,included_base,3,3,0,0,3,3,1.0
+2057-3995,,included_base,0,0,0,0,0,0,
+2057-4347,Clinical and Experimental Dental Research,included_base,0,0,0,0,0,0,
+2058-7716,Cell Death Discovery,included_extension_ge50,2,2,0,0,2,2,1.0
+2059-0105,npj Vaccines,included_base,0,0,0,0,0,0,
+2059-3635,Signal Transduction and Targeted Therapy,included_base,1,1,0,0,1,1,1.0
+2059-7037,npj Clean Water,included_base,0,0,0,0,0,0,
+2066-6845,Carpathian Journal of Food Science and Technology,included_base,0,0,0,0,0,0,
+2066-8201,INCAS BULLETIN,included_base,0,0,0,0,0,0,
+2068-6609,Food and Environment Safety Journal,included_extension_ge50,1,1,0,0,1,1,1.0
+2070-0237,Journal of Scientific Research,included_base,0,0,0,0,0,0,
+2070-4003,Iraqi Journal of Physics,included_base,0,0,0,0,0,0,
+2071-3894,Iraqi Journal of Market Research and Consumer Protection,included_base,0,0,0,0,0,0,
+2071-5528,Kufa Journal of Engineering,included_base,1,1,0,0,1,1,1.0
+2072-1439,Journal of Thoracic Disease,included_base,0,0,0,0,0,0,
+2072-5981,,included_base,0,0,0,0,0,0,
+2072-6651,Toxins,included_base,1,0,0,1,0,0,
+2072-666X,Micromachines,included_base,5,4,0,1,4,4,1.0
+2072-8921,,included_base,0,0,0,0,0,0,
+2073-4352,Crystals,included_base,4,4,0,0,4,4,1.0
+2073-4395,Agronomy,included_base,0,0,0,0,0,0,
+2073-4409,Cells,included_base,0,0,0,0,0,0,
+2073-8684,Food Science and Technology,included_base,0,0,0,0,0,0,
+2073-9583,Metaloznavstvo ta obrobka metalìv,included_base,0,0,0,0,0,0,
+2074-272X,,included_base,0,0,0,0,0,0,
+2075-1702,Machines,included_base,0,0,0,0,0,0,
+2075-1729,Life,included_base,0,0,0,0,0,0,
+2075-4418,Diagnostics,included_base,2,1,0,1,1,1,1.0
+2075-4442,Lubricants,included_base,0,0,0,0,0,0,
+2075-4701,Metals,included_base,2,2,0,0,2,2,1.0
+2075-5309,Buildings,included_base,1,1,0,0,1,1,1.0
+2075-8545,Nanotechnologies in Construction A Scientific Internet-Journal,included_base,2,2,0,0,2,2,1.0
+2076-0817,Pathogens,included_base,1,1,0,0,1,1,1.0
+2076-0825,Actuators,included_base,0,0,0,0,0,0,
+2076-2607,Microorganisms,included_base,1,1,0,0,1,1,1.0
+2076-2615,Animals,included_base,2,2,0,0,2,2,1.0
+2076-3417,Applied Sciences,included_base,13,12,0,1,12,12,1.0
+2076-3921,Antioxidants,included_base,1,1,0,0,1,1,1.0
+2076-393X,Vaccines,included_base,1,1,0,0,1,1,1.0
+2077-0375,Membranes,included_base,0,0,0,0,0,0,
+2077-0472,Agriculture,included_base,0,0,0,0,0,0,
+2077-1304,Metal and Casting of Ukraine,included_extension_ge50,1,1,0,0,1,1,1.0
+2077-1312,Journal of Marine Science and Engineering,included_base,0,0,0,0,0,0,
+2077-5830,Journal of Kufa Physics,included_base,0,0,0,0,0,0,
+2077-7264,Технологія і техніка друкарства,included_base,0,0,0,0,0,0,
+2078-8665,Baghdad Science Journal,excluded_below_50,1,1,0,0,1,0,0.0
+2079-1372,PROBLEMS OF TRIBOLOGY,included_base,0,0,0,0,0,0,
+2079-1704,Himia Fizika ta Tehnologia Poverhni,included_extension_ge50,1,1,0,0,1,1,1.0
+2079-4983,Journal of Functional Biomaterials,included_base,3,3,0,0,3,3,1.0
+2079-4991,Nanomaterials,included_base,11,10,0,1,10,10,1.0
+2079-6374,Biosensors,included_base,14,12,0,2,12,12,1.0
+2079-6382,Antibiotics,included_base,0,0,0,0,0,0,
+2079-6439,Fibers,included_base,0,0,0,0,0,0,
+2079-6447,Colorants,included_extension_ge50,5,4,0,1,4,4,1.0
+2079-6552,Agroindustrial science,included_base,0,0,0,0,0,0,
+2079-7737,Biology,included_base,2,1,0,1,1,1,1.0
+2079-9276,Resources,included_base,0,0,0,0,0,0,
+2079-9284,Cosmetics,included_base,2,2,0,0,2,2,1.0
+2081-7738,Fatigue of Aircraft Structures,included_base,0,0,0,0,0,0,
+2084-980X,,included_base,0,0,0,0,0,0,
+2089-6514,Biology Medicine & Natural Product Chemistry,included_extension_ge50,1,1,0,0,1,1,1.0
+2090-1224,Journal of Advanced Research,excluded_below_50,1,1,0,0,1,0,0.0
+2090-536X,Egyptian Journal of Forensic Sciences,included_base,0,0,0,0,0,0,
+2093-3134,,included_base,0,0,0,0,0,0,
+2095-1779,Journal of Pharmaceutical Analysis,included_extension_ge50,1,1,0,0,1,1,1.0
+2095-6215,Journal of Highway and Transportation Research and Development (English Edition),included_base,0,0,0,0,0,0,
+2095-8099,Engineering,pending_date_or_retrieval,2,0,2,0,0,0,
+2095-8293,International Journal of Coal Science & Technology,included_base,0,0,0,0,0,0,
+2096-2428,Oil Crop Science,pending_date_or_retrieval,1,0,1,0,0,0,
+2096-4579,,included_base,0,0,0,0,0,0,
+2096-529X,精准医学杂志,pending_date_or_retrieval,1,0,1,0,0,0,
+2096-5745,CCS Chemistry,pending_date_or_retrieval,11,5,6,0,5,0,0.0
+2097-0927,陆军军医大学学报,included_extension_ge50,2,1,1,0,1,1,1.0
+2097-1168,National Science Open,included_base,0,0,0,0,0,0,
+2097-5430,SmartSys,excluded_below_50,1,1,0,0,1,0,0.0
+2097-5740,Environmental chemistry and safety,included_base,0,0,0,0,0,0,
+2097-6003,Opto-Electronic Technology,included_base,0,0,0,0,0,0,
+2148-7529,Selcuk Dental Journal,excluded_below_50,1,1,0,0,1,0,0.0
+2148-7847,Journal of Thermal Engineering,included_base,0,0,0,0,0,0,
+2149-0120,Journal of the Turkish Chemical Society Section A Chemistry,excluded_below_50,3,3,0,0,3,0,0.0
+2150-5551,Nano-Micro Letters,included_base,1,1,0,0,1,1,1.0
+2150-5578,Nano Biomedicine and Engineering,excluded_no_eligible_target,1,0,0,1,0,0,
+2150-7511,mBio,included_base,0,0,0,0,0,0,
+2156-7085,Biomedical Optics Express,included_base,11,10,0,1,10,10,1.0
+2158-3226,AIP Advances,excluded_below_50,1,1,0,0,1,0,0.0
+2159-3930,Optical Materials Express,excluded_below_50,3,1,0,2,1,0,0.0
+2164-2591,Translational Vision Science & Technology,included_base,1,1,0,0,1,1,1.0
+2167-8677,Dentistry 3000,included_base,1,1,0,0,1,1,1.0
+2169-7574,Plastic & Reconstructive Surgery Global Open,excluded_no_eligible_target,1,0,0,1,0,0,
+2176-1515,Tecnologia em Metalurgia Materiais e Mineração,included_base,0,0,0,0,0,0,
+2183-6493,,included_base,0,0,0,0,0,0,
+2190-4286,Beilstein Journal of Nanotechnology,included_base,2,2,0,0,2,2,1.0
+2190-4715,Environmental Sciences Europe,included_extension_ge50,1,1,0,0,1,1,1.0
+2190-4987,Earth System Dynamics,included_base,0,0,0,0,0,0,
+2190-5495,Applied Water Science,included_base,0,0,0,0,0,0,
+2190-5991,Journal of Cachexia Sarcopenia and Muscle,included_base,0,0,0,0,0,0,
+2190-7439,Photonic Sensors,included_base,0,0,0,0,0,0,
+2191-1363,ChemistryOpen,included_base,5,5,0,0,5,5,1.0
+2191-9151,,included_base,0,0,0,0,0,0,
+2192-2209,Natural Products and Bioprospecting,included_base,0,0,0,0,0,0,
+2192-8576,Advanced Optical Technologies,included_base,0,0,0,0,0,0,
+2192-8614,Nanophotonics,included_base,3,3,0,0,3,3,1.0
+2194-1459,Materials for Renewable and Sustainable Energy,included_base,0,0,0,0,0,0,
+2194-8771,Journal of sensors and sensor systems,included_base,0,0,0,0,0,0,
+2196-5404,Nano Convergence,included_base,0,0,0,0,0,0,
+2196-7350,Advanced Materials Interfaces,excluded_below_50,1,1,0,0,1,0,0.0
+2197-4225,ROBOMECH Journal,included_base,0,0,0,0,0,0,
+2197-4365,Bioresources and Bioprocessing,included_base,1,0,0,1,0,0,
+2197-8670,Geoenvironmental Disasters,included_base,0,0,0,0,0,0,
+2198-0802,Fashion and Textiles,included_base,0,0,0,0,0,0,
+2198-3844,Advanced Science,included_base,47,46,0,1,46,45,0.9782608695652174
+2199-160X,Advanced Electronic Materials,excluded_below_50,1,1,0,0,1,0,0.0
+2206-7418,Nanotheranostics,included_extension_ge50,1,1,0,0,1,1,1.0
+2210-9099,,included_base,0,0,0,0,0,0,
+2211-3835,Acta Pharmaceutica Sinica B,included_extension_ge50,3,3,0,0,3,2,0.6666666666666666
+2211-5463,FEBS Open Bio,included_base,1,0,0,1,0,0,
+2211-7156,Results in Chemistry,pending_date_or_retrieval,25,2,20,3,2,0,0.0
+2211-7539,Medical Mycology Case Reports,included_extension_ge50,1,1,0,0,1,1,1.0
+2212-4268,Journal of Oral Biology and Craniofacial Research,included_base,0,0,0,0,0,0,
+2213-2317,Redox Biology,included_base,1,1,0,0,1,1,1.0
+2213-4530,Food Science and Human Wellness,included_base,1,0,1,0,0,0,
+2213-5979,Photoacoustics,included_base,0,0,0,0,0,0,
+2213-9621,Micro and Nano Systems Letters,included_base,0,0,0,0,0,0,
+2214-031X,Journal of Orthopaedic Translation,included_base,0,0,0,0,0,0,
+2214-157X,Case Studies in Thermal Engineering,included_extension_ge50,2,2,0,0,2,2,1.0
+2214-1804,Sensing and Bio-Sensing Research,pending_date_or_retrieval,2,0,1,1,0,0,
+2214-5095,Case Studies in Construction Materials,included_extension_ge50,2,2,0,0,1,1,0.5
+2214-7500,Toxicology Reports,included_base,0,0,0,0,0,0,
+2215-0161,MethodsX,included_base,1,1,0,0,1,1,1.0
+2215-017X,,included_base,0,0,0,0,0,0,
+2217-379X,Journal of Graphic Engineering and Design,included_base,0,0,0,0,0,0,
+2218-1989,,included_base,0,0,0,0,0,0,
+2218-1997,Universe,included_extension_ge50,1,1,0,0,1,1,1.0
+2218-273X,Biomolecules,included_base,1,1,0,0,1,1,1.0
+2220-9506,Devices and Methods of Measurements,included_extension_ge50,1,1,0,0,1,1,1.0
+2221-996X,Biological Products Prevention Diagnosis Treatment,included_extension_ge50,1,1,0,0,1,1,1.0
+2223-7690,Friction,included_base,1,1,0,0,1,1,1.0
+2223-7747,Plants,included_base,0,0,0,0,0,0,
+2224-1507,PAIN JOINTS SPINE,included_base,1,1,0,0,1,1,1.0
+2226-1494,Scientific and technical journal of information technologies mechanics and optics,included_base,2,2,0,0,2,2,1.0
+2226-4108,Journal of Advanced Ceramics,included_base,0,0,0,0,0,0,
+2226-4310,Aerospace,included_base,0,0,0,0,0,0,
+2226-4787,Pharmacy,included_base,0,0,0,0,0,0,
+2227-7080,Technologies,included_base,0,0,0,0,0,0,
+2227-7390,Mathematics,included_base,0,0,0,0,0,0,
+2227-9040,Chemosensors,included_base,10,9,0,1,9,9,1.0
+2227-9059,Biomedicines,included_base,1,1,0,0,1,1,1.0
+2228-5652,Bioimpacts,included_base,0,0,0,0,0,0,
+2228-5881,Advanced Pharmaceutical Bulletin,included_base,0,0,0,0,0,0,
+2233-6079,Diabetes & Metabolism Journal,included_extension_ge50,1,1,0,0,1,1,1.0
+2234-7658,Restorative Dentistry & Endodontics,included_base,0,0,0,0,0,0,
+2234-943X,Frontiers in Oncology,included_extension_ge50,2,1,0,1,1,1,1.0
+2235-2988,Frontiers in Cellular and Infection Microbiology,excluded_no_eligible_target,1,0,0,1,0,0,
+2238-7854,Journal of Materials Research and Technology,pending_date_or_retrieval,6,0,6,0,0,0,
+2251-7227,Journal of theoretical and applied physics,excluded_below_50,2,2,0,0,2,0,0.0
+2252-4444,Jurnal Teknik Mesin,included_base,0,0,0,0,0,0,
+2252-4940,International Journal of Renewable Energy Development,included_base,0,0,0,0,0,0,
+2277-4025,National Journal of Clinical Anatomy,excluded_below_50,1,1,0,0,1,0,0.0
+2289-4659,,included_base,0,0,0,0,0,0,
+2292-8782,Biofuel Research Journal,included_base,0,0,0,0,0,0,
+2296-2646,Frontiers in Chemistry,included_base,10,9,0,1,9,9,1.0
+2296-4185,Frontiers in Bioengineering and Biotechnology,included_base,2,2,0,0,2,2,1.0
+2296-424X,Frontiers in Physics,included_base,0,0,0,0,0,0,
+2296-598X,Frontiers in Energy Research,included_base,0,0,0,0,0,0,
+2296-634X,Frontiers in Cell and Developmental Biology,included_extension_ge50,4,3,0,1,3,3,1.0
+2296-6463,Frontiers in Earth Science,included_base,0,0,0,0,0,0,
+2296-665X,Frontiers in Environmental Science,included_base,0,0,0,0,0,0,
+2296-7745,Frontiers in Marine Science,included_base,0,0,0,0,0,0,
+2296-8016,Frontiers in Materials,included_base,1,1,0,0,1,1,1.0
+2296-858X,Frontiers in Medicine,included_extension_ge50,1,1,0,0,1,1,1.0
+2296-861X,Frontiers in Nutrition,included_base,1,1,0,0,1,1,1.0
+2296-875X,Frontiers in Surgery,excluded_no_eligible_target,4,0,0,4,0,0,
+2296-889X,Frontiers in Molecular Biosciences,included_base,1,0,0,1,0,0,
+2296-9144,Frontiers in Robotics and AI,included_base,0,0,0,0,0,0,
+2297-3079,Frontiers in Mechanical Engineering,included_base,1,0,0,1,0,0,
+2297-3362,Frontiers in Built Environment,included_base,1,1,0,0,1,1,1.0
+2297-8739,Separations,included_base,0,0,0,0,0,0,
+2301-8119,Jurnal Ilmiah Rekayasa Pertanian dan Biosistem,excluded_below_50,1,1,0,0,1,0,0.0
+2303-0623,Jurnal Bahan Alam Terbarukan,included_base,0,0,0,0,0,0,
+2304-4497,,included_base,0,0,0,0,0,0,
+2304-6732,Photonics,included_base,3,3,0,0,3,3,1.0
+2304-6740,Inorganics,included_base,2,2,0,0,2,2,1.0
+2304-6767,Dentistry Journal,included_base,1,0,0,1,0,0,
+2304-8158,Foods,included_base,7,6,0,1,6,6,1.0
+2304-974X,Ukrainian Food Journal,included_base,0,0,0,0,0,0,
+2305-2066,Drug development & registration,included_base,0,0,0,0,0,0,
+2305-6304,Toxics,included_base,2,2,0,0,2,2,1.0
+2305-6932,Wasit Journal of Engineering Sciences,included_base,0,0,0,0,0,0,
+2305-7084,ChemEngineering,included_base,0,0,0,0,0,0,
+2306-1626,Proceedings of the NTUU “Igor Sikorsky KPI” Series Chemical engineering ecology and resource saving,included_base,0,0,0,0,0,0,
+2306-4145,Zaporozhye Medical Journal,included_base,0,0,0,0,0,0,
+2306-5354,Bioengineering,included_base,2,2,0,0,2,2,1.0
+2306-5710,Beverages,included_base,0,0,0,0,0,0,
+2306-7381,Veterinary Sciences,included_base,1,1,0,0,1,1,1.0
+2307-3489,,included_base,0,0,0,0,0,0,
+2307-4108,Kuwait Journal of Science,pending_date_or_retrieval,1,0,1,0,0,0,
+2307-549X,ARO-The Scientific Journal of Koya University,included_extension_ge50,1,1,0,0,1,1,1.0
+2308-8303,Journal of organic and pharmaceutical chemistry,included_extension_ge50,1,1,0,0,1,1,1.0
+2309-608X,Journal of Fungi,included_base,1,1,0,0,1,1,1.0
+2310-1008,Ukrainian Journal of Food Science,included_base,0,0,0,0,0,0,
+2310-2861,Gels,included_base,5,4,0,1,4,4,1.0
+2311-5521,Fluids,included_base,1,1,0,0,1,1,1.0
+2311-5629,C – Journal of Carbon Research,included_base,0,0,0,0,0,0,
+2311-5637,Fermentation,included_base,1,1,0,0,1,1,1.0
+2311-7524,Horticulturae,included_base,0,0,0,0,0,0,
+2312-3222,French-Ukrainian Journal of Chemistry,included_base,1,1,0,0,1,1,1.0
+2312-4334,East European Journal of Physics,included_base,1,1,0,0,1,1,1.0
+2312-7481,Magnetochemistry,included_base,1,1,0,0,1,1,1.0
+2312-8143,RUDN Journal of Engineering Researches,included_base,0,0,0,0,0,0,
+2313-0105,Batteries,included_base,0,0,0,0,0,0,
+2313-3937,World Journal of Experimental Biosciences,included_base,0,0,0,0,0,0,
+2313-4321,Recycling,included_base,0,0,0,0,0,0,
+2313-433X,Journal of Imaging,included_extension_ge50,1,1,0,0,1,1,1.0
+2313-5727,Polytechnic Journal,excluded_below_50,1,1,0,0,1,0,0.0
+2313-7673,Biomimetics,included_base,3,3,0,0,3,3,1.0
+2313-8734,,included_base,0,0,0,0,0,0,
+2314-7245,Future Journal of Pharmaceutical Sciences,included_base,0,0,0,0,0,0,
+2314-8535,Beni-Suef University Journal of Basic and Applied Sciences,included_base,0,0,0,0,0,0,
+2321-1563,Journal of Ayurveda and Holistic Medicine,included_base,0,0,0,0,0,0,
+2322-5270,International journal of aquatic biology,included_base,0,0,0,0,0,0,
+2329-423X,Neurophotonics,included_base,1,1,0,0,1,1,1.0
+2331-1916,Cogent Engineering,excluded_below_50,1,1,0,0,1,0,0.0
+2331-8325,BIO-PROTOCOL,included_base,11,11,0,0,11,11,1.0
+2333-5084,Earth and Space Science,included_base,0,0,0,0,0,0,
+2334-2536,Optica,excluded_below_50,2,2,0,0,2,0,0.0
+2336-5382,Acta Polytechnica CTU Proceedings,included_base,0,0,0,0,0,0,
+2339-0913,Jurnal Sylva Lestari,included_base,0,0,0,0,0,0,
+2345-5357,Applied food biotechnology,included_base,1,0,1,0,0,0,
+2352-9520,OpenNano,pending_date_or_retrieval,1,0,1,0,0,0,
+2353-5156,Production Engineering Archives,included_base,0,0,0,0,0,0,
+2356-4814,,included_base,0,0,0,0,0,0,
+2364-9534,AAPS Open,included_base,1,1,0,0,1,1,1.0
+2365-421X,EJNMMI Radiopharmacy and Chemistry,included_extension_ge50,1,1,0,0,1,1,1.0
+2365-6271,3D Printing in Medicine,included_base,0,0,0,0,0,0,
+2373-2822,eNeuro,included_extension_ge50,1,1,0,0,1,1,1.0
+2373-8065,npj Microgravity,included_base,0,0,0,0,0,0,
+2374-7943,ACS Central Science,included_base,5,4,0,1,4,2,0.5
+2375-2548,Science Advances,included_base,11,11,0,0,11,11,1.0
+2378-0967,APL Photonics,excluded_below_50,1,1,0,0,1,0,0.0
+2379-5042,mSphere,included_base,0,0,0,0,0,0,
+2379-5077,mSystems,included_base,0,0,0,0,0,0,
+2382-5340,BIBECHANA,included_base,0,0,0,0,0,0,
+2396-8370,npj Science of Food,included_base,0,0,0,0,0,0,
+2397-2106,npj Materials Degradation,included_base,2,2,0,0,2,2,1.0
+2397-4621,npj Flexible Electronics,included_base,0,0,0,0,0,0,
+2397-4648,npj Quantum Materials,included_base,0,0,0,0,0,0,
+2397-7132,npj 2D Materials and Applications,included_base,0,0,0,0,0,0,
+2398-8835,Health Science Reports,included_base,0,0,0,0,0,0,
+2399-1399,Food Quality and Safety,excluded_below_50,1,1,0,0,1,0,0.0
+2399-3642,Communications Biology,included_base,1,0,0,1,0,0,
+2399-3650,Communications Physics,included_base,0,0,0,0,0,0,
+2399-3669,Communications Chemistry,included_base,12,10,0,2,10,10,1.0
+2405-5808,Biochemistry and Biophysics Reports,included_base,1,1,0,0,1,1,1.0
+2405-6383,Animal nutrition,included_base,0,0,0,0,0,0,
+2405-805X,Synthetic and Systems Biotechnology,included_base,0,0,0,0,0,0,
+2405-8440,Heliyon,included_extension_ge50,3,1,1,1,1,1,1.0
+2407-6902,,included_base,0,0,0,0,0,0,
+2408-7920,African Journal Of Applied Research,included_base,0,0,0,0,0,0,
+2409-5613,Chimica Techno Acta,included_base,0,0,0,0,0,0,
+2409-9279,,included_base,0,0,0,0,0,0,
+2410-2512,Сибирский научный медицинский журнал,included_extension_ge50,1,1,0,0,1,1,1.0
+2410-339X,,included_base,0,0,0,0,0,0,
+2410-6593,Fine Chemical Technologies,included_base,0,0,0,0,0,0,
+2410-7751,Biotechnologia Acta,included_base,0,0,0,0,0,0,
+2411-5134,,included_base,0,0,0,0,0,0,
+2411-5150,Vision,included_base,0,0,0,0,0,0,
+2411-9636,Solar Energy and Sustainable Development,included_base,0,0,0,0,0,0,
+2411-9660,Designs,included_base,0,0,0,0,0,0,
+2412-3811,Infrastructures,included_base,0,0,0,0,0,0,
+2412-382X,Quantum Beam Science,included_base,0,0,0,0,0,0,
+2413-4155,Sci,included_base,0,0,0,0,0,0,
+2415-4822,International Journal on Humanities and Social Sciences,included_base,0,0,0,0,0,0,
+2448-0916,Cadernos Cajuína,included_base,0,0,0,0,0,0,
+2452-1779,,included_base,0,0,0,0,0,0,
+2452-199X,Bioactive Materials,included_base,0,0,0,0,0,0,
+2453-675X,Acta Tecnología,included_base,0,0,0,0,0,0,
+2460-6065,Jurnal Kimia VALENSI,included_base,0,0,0,0,0,0,
+2465-6666,Babcock University Medical Journal,included_base,0,0,0,0,0,0,
+2466-4774,Contemporary Agriculture,included_base,0,0,0,0,0,0,
+2468-0672,HardwareX,included_base,0,0,0,0,0,0,
+2468-2179,Journal of Science Advanced Materials and Devices,pending_date_or_retrieval,4,0,4,0,0,0,
+2468-2330,The Cell Surface,included_base,0,0,0,0,0,0,
+2470-1343,ACS Omega,included_base,69,65,0,4,65,62,0.9538461538461539
+2472-5552,SLAS DISCOVERY,excluded_below_50,5,5,0,0,5,2,0.4
+2472-6303,SLAS TECHNOLOGY,excluded_below_50,1,1,0,0,1,0,0.0
+2475-4455,Plant Direct,included_extension_ge50,1,1,0,0,1,1,1.0
+2475-9066,The Journal of Open Source Software,included_base,0,0,0,0,0,0,
+2477-2143,Pendas Jurnal Ilmiah Pendidikan Dasar,included_base,0,0,0,0,0,0,
+2477-5398,KOVALEN Jurnal Riset Kimia,included_base,0,0,0,0,0,0,
+2498-700X,International Journal of Engineering and Management Sciences,included_base,0,0,0,0,0,0,
+2500-0535,,included_base,0,0,0,0,0,0,
+2502-9258,Communications in Science and Technology,included_base,1,1,0,0,1,1,1.0
+2504-3110,Fractal and Fractional,included_base,0,0,0,0,0,0,
+2504-446X,Drones,included_base,0,0,0,0,0,0,
+2504-4494,Journal of Manufacturing and Materials Processing,included_base,0,0,0,0,0,0,
+2504-4990,,included_base,0,0,0,0,0,0,
+2504-5377,Colloids and Interfaces,included_base,1,0,0,1,0,0,
+2509-9280,European Radiology Experimental,included_base,1,1,0,0,1,1,1.0
+2509-9396,SynOpen,excluded_below_50,1,1,0,0,1,0,0.0
+2513-2814,Ceylon Journal of Science,included_base,0,0,0,0,0,0,
+2515-2564,Contact,excluded_no_eligible_target,1,0,0,1,0,0,
+2515-7620,Environmental Research Communications,included_extension_ge50,1,1,0,0,1,1,1.0
+2515-7639,Journal of Physics Materials,included_extension_ge50,2,1,1,0,1,1,1.0
+2515-7647,Journal of Physics Photonics,included_extension_ge50,5,5,0,0,5,5,1.0
+2515-7655,Journal of Physics Energy,included_extension_ge50,3,3,0,0,3,3,1.0
+2516-0230,Nanoscale Advances,included_base,8,5,0,3,5,5,1.0
+2516-8290,Access Microbiology,included_base,0,0,0,0,0,0,
+2518-7198,Bulletin of the Karaganda University Physics Series,included_base,0,0,0,0,0,0,
+2520-0917,Journal of Engineering and Sustainable Development,included_base,0,0,0,0,0,0,
+2521-1943,Mechanics and Advanced Technologies,included_base,0,0,0,0,0,0,
+2521-327X,,included_base,0,0,0,0,0,0,
+2521-9154,Al-Nahrain Journal for Engineering Sciences,included_base,0,0,0,0,0,0,
+2521-9200,Journal of Pure & Applied Sciences,included_base,0,0,0,0,0,0,
+2522-4182,Building constructions Theory and Practice,included_base,0,0,0,0,0,0,
+2522-5782,Journal of Cannabis Research,included_base,0,0,0,0,0,0,
+2522-9869,Eurasian journal of physics and functional materials,included_extension_ge50,2,2,0,0,2,2,1.0
+2523-1006,,included_base,0,0,0,0,0,0,
+2524-7867,Biochar,included_base,0,0,0,0,0,0,
+2527-2616,,included_base,0,0,0,0,0,0,
+2528-3561,Jurnal Serambi Engineering,included_base,0,0,0,0,0,0,
+2532-3997,Substantia,included_base,0,0,0,0,0,0,
+2537-4338,European Journal of Materials Science and Engineering,included_base,0,0,0,0,0,0,
+2539-6056,Journal of Associated Medical Sciences,included_extension_ge50,1,1,0,0,1,1,1.0
+2539-6161,Engineering and Applied Science Research,included_base,0,0,0,0,0,0,
+2541-9811,Himičeskaâ bezopasnostʹ.,included_base,0,0,0,0,0,0,
+2542-4653,SciPost Physics,included_base,0,0,0,0,0,0,
+2545-5818,ARID ZONE JOURNAL OF ENGINEERING TECHNOLOGY AND ENVIRONMENT,included_base,1,1,0,0,1,1,1.0
+2550-2166,Food Research,included_base,0,0,0,0,0,0,
+2561-987X,Canadian Prosthetics & Orthotics Journal,included_base,0,0,0,0,0,0,
+2567-3165,InfoMat,excluded_below_50,1,1,0,0,1,0,0.0
+2571-581X,Frontiers in Sustainable Food Systems,included_base,2,2,0,0,2,2,1.0
+2571-6131,Ceramics,included_base,4,4,0,0,4,4,1.0
+2571-6255,Fire,included_base,0,0,0,0,0,0,
+2571-712X,Particles,included_base,0,0,0,0,0,0,
+2571-8797,Clean Technologies,included_base,0,0,0,0,0,0,
+2571-9408,Heritage,included_base,0,0,0,0,0,0,
+2571-9637,Surfaces,included_base,0,0,0,0,0,0,
+2577-8196,Engineering Reports,excluded_below_50,1,1,0,0,1,0,0.0
+2578-3270,International Journal of Ceramic Engineering & Science,excluded_below_50,2,2,0,0,2,0,0.0
+2578-9430,microPublication biology,included_extension_ge50,2,1,0,1,1,1,1.0
+2588-9338,Journal of Biosafety and Biosecurity,pending_date_or_retrieval,1,0,1,0,0,0,
+2589-0042,iScience,included_base,1,0,0,1,0,0,
+2590-0064,Materials Today Bio,included_base,12,11,0,1,11,11,1.0
+2590-048X,Results in Materials,pending_date_or_retrieval,4,0,3,1,0,0,
+2590-0498,Materials Today Advances,pending_date_or_retrieval,2,0,1,1,0,0,
+2590-1230,Results in Engineering,pending_date_or_retrieval,6,1,3,2,1,0,0.0
+2590-1370,Biosensors and Bioelectronics X,pending_date_or_retrieval,1,0,1,0,0,0,
+2590-1478,Optical Materials X,pending_date_or_retrieval,2,0,2,0,0,0,
+2590-1508,Materials Letters X,pending_date_or_retrieval,1,0,1,0,0,0,
+2590-1524,Journal of Structural Biology X,included_base,1,0,0,1,0,0,
+2590-1567,International Journal of Pharmaceutics X,included_base,3,3,0,0,3,3,1.0
+2590-1575,Food Chemistry X,included_base,2,2,0,0,2,2,1.0
+2594-1925,Revista de Ciencias Tecnológicas,included_base,0,0,0,0,0,0,
+2602-473X,AQUATIC SCIENCES AND ENGINEERING,excluded_below_50,1,1,0,0,1,0,0.0
+2610-3540,Volcanica,included_base,0,0,0,0,0,0,
+2618-7272,Food systems,included_base,1,0,0,1,0,0,
+2620-2832,Proceedings on Engineering Sciences,included_base,0,0,0,0,0,0,
+2622-0008,,included_base,0,0,0,0,0,0,
+2624-5558,Corrosion and Materials Degradation,included_base,0,0,0,0,0,0,
+2624-599X,Acoustics,included_base,0,0,0,0,0,0,
+2624-7402,AgriEngineering,included_base,0,0,0,0,0,0,
+2624-781X,Reactions,included_extension_ge50,1,1,0,0,1,1,1.0
+2624-8212,Frontiers in Artificial Intelligence,included_base,0,0,0,0,0,0,
+2624-845X,Journal of Nanotheranostics,included_base,0,0,0,0,0,0,
+2624-8549,Chemistry,included_base,3,3,0,0,3,3,1.0
+2628-5096,Pharmaceutical Fronts,excluded_below_50,1,1,0,0,1,0,0.0
+2628-5452,,included_base,0,0,0,0,0,0,
+2628-9725,Chemistry - Methods,excluded_below_50,3,3,0,0,3,1,0.3333333333333333
+2630-1180,Sciences des Structures et de la Matiere,excluded_below_50,1,1,0,0,1,0,0.0
+2632-3338,The Planetary Science Journal,included_base,0,0,0,0,0,0,
+2632-6736,Data-Centric Engineering,included_base,0,0,0,0,0,0,
+2633-0679,RSC Chemical Biology,included_base,10,7,0,3,7,7,1.0
+2633-5409,Materials Advances,included_base,2,2,0,0,2,2,1.0
+2633-8386,Reproduction and Fertility,included_extension_ge50,1,1,0,0,1,1,1.0
+2634-3606,Environmental Science Atmospheres,included_base,0,0,0,0,0,0,
+2635-0998,Sensors & Diagnostics,included_base,0,0,0,0,0,0,
+2636-0772,,included_base,0,0,0,0,0,0,
+2637-9368,Carbon Energy,excluded_below_50,2,2,0,0,2,0,0.0
+2641-5275,Biomaterial Investigations in Dentistry,included_base,1,1,0,0,1,1,1.0
+2645-2685,ABUAD Journal of Engineering Research and Development (AJERD),included_base,0,0,0,0,0,0,
+2661-801X,BMC Chemistry,included_base,2,2,0,0,2,2,1.0
+2661-8850,BMC Molecular and Cell Biology,included_extension_ge50,1,1,0,0,1,1,1.0
+2661-8974,Food Production Processing and Nutrition,included_base,0,0,0,0,0,0,
+2662-1991,PhotoniX,included_base,0,0,0,0,0,0,
+2662-4435,Communications Earth & Environment,included_base,0,0,0,0,0,0,
+2662-4443,Communications Materials,included_base,3,0,0,3,0,0,
+2662-4745,Railway Engineering Science,included_base,0,0,0,0,0,0,
+2662-4966,Microplastics and Nanoplastics,included_base,0,0,0,0,0,0,
+2662-5407,Advances in Bridge Engineering,included_base,0,0,0,0,0,0,
+2662-7671,BMC Complementary Medicine and Therapies,included_base,0,0,0,0,0,0,
+2662-8643,,included_base,0,0,0,0,0,0,
+2662-9984,,included_base,0,0,0,0,0,0,
+2663-1334,,included_base,0,0,0,0,0,0,
+2663-628X,Science Journal of University of Zakho,included_base,0,0,0,0,0,0,
+2665-0983,Fashion and Textiles Review.,included_base,0,0,0,0,0,0,
+2665-9107,Forensic Science International Reports,excluded_no_eligible_target,1,0,0,1,0,0,
+2666-0326,Physics Open,pending_date_or_retrieval,2,0,2,0,0,0,
+2666-0539,Sensors and Actuators Reports,pending_date_or_retrieval,4,0,3,1,0,0,
+2666-1667,STAR Protocols,included_base,1,0,0,1,0,0,
+2666-352X,Applications in Energy and Combustion Science,included_extension_ge50,1,1,0,0,1,1,1.0
+2666-3864,Cell Reports Physical Science,included_extension_ge50,1,1,0,0,1,1,1.0
+2666-4690,Journal of Photochemistry and Photobiology,included_extension_ge50,1,1,0,0,1,1,1.0
+2666-4984,Environmental Science and Ecotechnology,included_base,0,0,0,0,0,0,
+2666-5239,Applied Surface Science Advances,pending_date_or_retrieval,3,1,2,0,1,1,1.0
+2666-5344,Biomaterials and Biosystems,included_base,0,0,0,0,0,0,
+2666-5395,Open Ceramics,included_extension_ge50,1,1,0,0,1,1,1.0
+2666-5425,Giant,pending_date_or_retrieval,1,1,0,0,0,0,0.0
+2666-5557,Radiation Medicine and Protection,pending_date_or_retrieval,1,0,1,0,0,0,
+2666-5662,Food Chemistry Molecular Sciences,included_base,0,0,0,0,0,0,
+2666-6758,The Innovation,included_base,1,0,0,1,0,0,
+2666-6820,Composites Part C Open Access,included_extension_ge50,2,2,0,0,2,2,1.0
+2666-8211,Chemical Engineering Journal Advances,pending_date_or_retrieval,2,0,2,0,0,0,
+2666-8319,Talanta Open,pending_date_or_retrieval,1,0,1,0,0,0,
+2666-8459,Results in Surfaces and Interfaces,pending_date_or_retrieval,4,0,2,2,0,0,
+2666-8939,Carbohydrate Polymer Technologies and Applications,pending_date_or_retrieval,3,0,3,0,0,0,
+2666-934X,JCIS Open,included_base,1,0,1,0,0,0,
+2666-9501,Results in Optics,pending_date_or_retrieval,5,0,4,1,0,0,
+2666-951X,Tetrahedron Chem,pending_date_or_retrieval,1,0,1,0,0,0,
+2667-0224,Chemical Physics Impact,pending_date_or_retrieval,9,2,7,0,1,0,0.0
+2667-0747,Biophysical Reports,included_base,0,0,0,0,0,0,
+2667-2375,Cell Reports Methods,included_base,4,3,0,1,3,3,1.0
+2667-2405,Supramolecular Materials,pending_date_or_retrieval,1,0,1,0,0,0,
+2667-3126,Chemical Thermodynamics and Thermal Analysis,excluded_below_50,1,1,0,0,1,0,0.0
+2667-3258,Fundamental Research,excluded_below_50,1,1,0,0,1,0,0.0
+2668-4748,The Annals of “Dunarea de Jos” University of Galati Fascicle IX Metallurgy and Materials Science,included_base,0,0,0,0,0,0,
+2673-2688,AI,included_base,0,0,0,0,0,0,
+2673-2718,Frontiers in Chemical Engineering,included_base,0,0,0,0,0,0,
+2673-3013,Frontiers in Nanotechnology,included_base,1,1,0,0,1,1,1.0
+2673-3080,Frontiers in Toxicology,included_base,0,0,0,0,0,0,
+2673-3129,Frontiers in Medical Technology,included_extension_ge50,1,1,0,0,1,1,1.0
+2673-3161,Applied Mechanics,included_base,0,0,0,0,0,0,
+2673-3269,Optics,included_base,0,0,0,0,0,0,
+2673-3501,Applied Nano,included_base,0,0,0,0,0,0,
+2673-3951,Modelling—International Open Access Journal of Modelling in Engineering Science,included_base,1,1,0,0,1,1,1.0
+2673-3978,Electronic Materials,included_base,0,0,0,0,0,0,
+2673-3994,Fuels,included_base,0,0,0,0,0,0,
+2673-4079,Sustainable Chemistry,included_base,0,0,0,0,0,0,
+2673-4109,CivilEng,included_base,0,0,0,0,0,0,
+2673-4117,Eng—Advances in Engineering,included_base,0,0,0,0,0,0,
+2673-4125,Biophysica,included_extension_ge50,2,1,0,1,1,1,1.0
+2673-4141,Hydrogen,included_base,0,0,0,0,0,0,
+2673-4176,Polysaccharides,included_base,0,0,0,0,0,0,
+2673-4524,Frontiers in Sustainability,included_base,0,0,0,0,0,0,
+2673-4532,Analytica—A Journal of Analytical Chemistry and Chemical Analysis,included_base,1,1,0,0,1,1,1.0
+2673-4842,Frontiers in Oral Health,included_base,0,0,0,0,0,0,
+2673-4915,Frontiers in Dental Medicine,included_base,1,0,0,1,0,0,
+2673-5067,Frontiers in Sensors,included_base,0,0,0,0,0,0,
+2673-5857,Frontiers in Electronics,excluded_no_eligible_target,1,0,0,1,0,0,
+2673-6187,Frontiers in Remote Sensing,included_base,0,0,0,0,0,0,
+2673-6209,Macromol—A Journal of Macromolecular Research,included_base,0,0,0,0,0,0,
+2673-6284,BioTech,included_base,0,0,0,0,0,0,
+2673-6497,Solids,included_base,0,0,0,0,0,0,
+2673-6853,Frontiers in Photonics,included_base,3,0,0,3,0,0,
+2673-6861,Frontiers in Rehabilitation Sciences,included_base,0,0,0,0,0,0,
+2673-687X,Nanomanufacturing,included_base,2,1,0,1,1,1,1.0
+2673-6918,Compounds,included_extension_ge50,1,1,0,0,1,1,1.0
+2673-706X,Nanoenergy Advances,included_base,0,0,0,0,0,0,
+2673-7094,Geotechnics,included_base,0,0,0,0,0,0,
+2673-7108,Construction Materials,included_base,0,0,0,0,0,0,
+2673-7167,Physchem,included_base,0,0,0,0,0,0,
+2673-7248,Textiles,included_base,0,0,0,0,0,0,
+2673-7256,Photochem,included_base,4,3,0,1,3,3,1.0
+2673-7264,Thermo,included_base,0,0,0,0,0,0,
+2673-7841,Frontiers in Catalysis,included_base,0,0,0,0,0,0,
+2673-8007,Applied Microbiology,included_base,0,0,0,0,0,0,
+2673-8015,Liquids,included_base,1,1,0,0,1,1,1.0
+2673-8023,Micro,included_base,0,0,0,0,0,0,
+2673-8619,Frontiers in Soil Science,excluded_no_eligible_target,1,0,0,1,0,0,
+2673-8724,Magnetism,included_base,0,0,0,0,0,0,
+2673-8783,Biomass,included_base,0,0,0,0,0,0,
+2673-8856,DNA,included_base,0,0,0,0,0,0,
+2673-8929,Microplastics,included_base,2,2,0,0,2,2,1.0
+2673-9283,Frontiers in Analytical Science,included_base,1,1,0,0,1,1,1.0
+2673-9410,,included_base,0,0,0,0,0,0,
+2673-9623,AppliedChem,included_base,0,0,0,0,0,0,
+2673-9895,Frontiers in Electronic Materials,excluded_no_eligible_target,1,0,0,1,0,0,
+2674-0095,Frontiers in Molecular Medicine,included_extension_ge50,1,1,0,0,1,1,1.0
+2674-0338,Frontiers in Drug Discovery,included_extension_ge50,1,1,0,0,1,1,1.0
+2674-0516,Powders,included_base,0,0,0,0,0,0,
+2674-063X,Alloys,included_base,0,0,0,0,0,0,
+2674-0702,Frontiers in Systems Biology,included_base,0,0,0,0,0,0,
+2674-0826,Frontiers in Ophthalmology,included_base,0,0,0,0,0,0,
+2674-0850,Frontiers in Drug Delivery,included_base,0,0,0,0,0,0,
+2674-1121,Frontiers in Food Science and Technology,included_base,0,0,0,0,0,0,
+2682-8383,Journal of Engineering Technology and Applied Physics,included_base,0,0,0,0,0,0,
+2683-6475,MUST Journal of Research and Development.,included_base,0,0,0,0,0,0,
+2688-268X,View,excluded_below_50,2,2,0,0,2,0,0.0
+2688-4011,Nano Select,excluded_no_eligible_target,1,0,0,1,0,0,
+2688-4046,Small Science,included_base,5,3,0,2,3,3,1.0
+2688-4062,Small Structures,excluded_below_50,5,5,0,0,5,0,0.0
+2690-3857,SPE Polymers,excluded_below_50,1,1,0,0,1,0,0.0
+2691-3399,PRX Quantum,included_base,0,0,0,0,0,0,
+2691-3704,JACS Au,included_base,17,14,0,3,14,13,0.9285714285714286
+2692-4560,Aggregate,excluded_below_50,40,38,0,2,38,0,0.0
+2693-1257,BioDesign Research,included_base,0,0,0,0,0,0,
+2693-8839,Infectious Diseases & Immunity,included_extension_ge50,1,1,0,0,1,1,1.0
+2694-2437,,included_base,0,0,0,0,0,0,
+2694-2445,ACS Physical Chemistry Au,included_base,4,4,0,0,4,4,1.0
+2694-2453,ACS Polymers Au,included_base,2,2,0,0,2,1,0.5
+2694-2461,ACS Materials Au,included_base,2,2,0,0,2,0,0.0
+2694-247X,ACS Organic & Inorganic Au,included_extension_ge50,3,2,0,1,2,1,0.5
+2694-2496,ACS Nanoscience Au,included_base,2,1,0,1,1,1,1.0
+2694-250X,ACS Measurement Science Au,included_base,4,3,0,1,3,2,0.6666666666666666
+2699-9293,Advanced Photonics Research,excluded_below_50,1,1,0,0,1,0,0.0
+2701-939X,Communications in development and assembling of textile products,included_base,0,0,0,0,0,0,
+2707-7179,AlQalam Journal of Medical and Applied Sciences,included_base,0,0,0,0,0,0,
+2708-0684,Electronic Journal of University of Aden for Basic and Applied Sciences,included_base,0,0,0,0,0,0,
+2709-9997,Student s Journal of Health Research Africa,excluded_below_50,1,1,0,0,1,0,0.0
+2710-0510,Revista Agrotecnológica Amazónica,included_base,0,0,0,0,0,0,
+2710-0766,Computer Systems and Information Technologies,included_base,0,0,0,0,0,0,
+2710-3315,Матеріали міжнародної науково-практиченої конференції Екологія Людина Суспільство,included_base,0,0,0,0,0,0,
+2712-0562,Sustainable Engineering and Innovation,included_base,0,0,0,0,0,0,
+2714-2817,,included_base,0,0,0,0,0,0,
+2715-016X,,included_base,0,0,0,0,0,0,
+2719-9509,,included_base,0,0,0,0,0,0,
+2726-6141,Journal of Theoretical Computational and Applied Mechanics,included_base,0,0,0,0,0,0,
+2730-5392,AI in Civil Engineering,included_base,0,0,0,0,0,0,
+2730-647X,Discover Water,included_extension_ge50,1,1,0,0,1,1,1.0
+2730-7700,,included_base,0,0,0,0,0,0,
+2730-7719,Discover Energy,included_base,0,0,0,0,0,0,
+2730-7727,Discover Materials,included_base,2,2,0,0,2,2,1.0
+2731-0809,Discover Artificial Intelligence,included_base,0,0,0,0,0,0,
+2731-3395,Communications Engineering,included_base,0,0,0,0,0,0,
+2731-3654,Biotechnology for Biofuels and Bioproducts,included_base,0,0,0,0,0,0,
+2731-3948,Carbon Neutrality,included_base,0,0,0,0,0,0,
+2731-4278,,included_base,0,0,0,0,0,0,
+2731-4286,Discover Food,included_base,1,1,0,0,1,1,1.0
+2731-4529,Holistic Integrative Oncology,included_extension_ge50,1,1,0,0,1,1,1.0
+2731-6319,Low-carbon Materials and Green Construction,included_base,0,0,0,0,0,0,
+2731-6564,Discover Mechanical Engineering,included_base,0,0,0,0,0,0,
+2731-6998,Collagen and Leather,included_base,1,1,0,0,1,1,1.0
+2731-9229,Discover Nano,included_base,5,4,0,1,4,4,1.0
+2731-9245,Food Safety and Risk,included_base,0,0,0,0,0,0,
+2731-9431,Discover Environment,included_base,0,0,0,0,0,0,
+2731-9598,Discover Agriculture,included_base,0,0,0,0,0,0,
+2731-9970,One Health Advances,included_base,1,0,0,1,0,0,
+2731-9989,,included_base,0,0,0,0,0,0,
+2732-5121,Open Research Europe,included_base,0,0,0,0,0,0,
+2744-2527,Science Engineering and Technology,included_base,0,0,0,0,0,0,
+2751-1219,Advanced Sensor Research,excluded_below_50,3,3,0,0,3,0,0.0
+2751-4595,Smart Molecules,included_base,15,14,0,1,14,14,1.0
+2751-4765,ChemistryEurope,excluded_below_50,12,9,0,3,9,1,0.1111111111111111
+2751-7446,BMEMat,excluded_below_50,1,1,0,0,1,0,0.0
+2751-9457,Information & Functional Materials,excluded_below_50,1,1,0,0,1,0,0.0
+2752-5724,Materials Futures,excluded_no_eligible_target,1,0,0,1,0,0,
+2752-6542,PNAS Nexus,included_base,1,1,0,0,1,1,1.0
+2753-8125,RSC Sustainability,included_base,0,0,0,0,0,0,
+2754-2726,ECS Sensors Plus,included_extension_ge50,2,2,0,0,2,2,1.0
+2755-0230,Life Metabolism,included_extension_ge50,1,1,0,0,1,1,1.0
+2755-1857,Applied Spectroscopy Practica,excluded_below_50,1,1,0,0,1,0,0.0
+2755-3701,RSC Applied Interfaces,included_base,0,0,0,0,0,0,
+2755-371X,RSC Applied Polymers,included_base,0,0,0,0,0,0,
+2765-0189,Animal Bioscience,included_base,0,0,0,0,0,0,
+2766-2098,Exploration,included_base,0,0,0,0,0,0,
+2767-3197,PLOS Sustainability and Transformation,included_base,0,0,0,0,0,0,
+2767-4401,Interdisciplinary materials,excluded_below_50,1,1,0,0,1,0,0.0
+2768-2811,Journal of Extracellular Biology,included_base,0,0,0,0,0,0,
+2768-6698,Frontiers in Bioscience-Landmark,included_base,1,1,0,0,1,1,1.0
+2769-643X,MedComm – Biomaterials and Applications,excluded_below_50,1,1,0,0,1,0,0.0
+2770-100X,mLife,included_base,1,1,0,0,1,1,1.0
+2770-5781,Clinical and Investigative Orthodontics,excluded_below_50,1,1,0,0,1,0,0.0
+2771-9316,Precision Chemistry,included_base,1,1,0,0,1,0,0.0
+2772-3917,Journal of Chromatography Open,included_base,0,0,0,0,0,0,
+2772-4166,Journal of Hazardous Materials Advances,excluded_no_eligible_target,1,0,0,1,0,0,
+2772-4220,Journal of Ionic Liquids,pending_date_or_retrieval,2,0,2,0,0,0,
+2772-5022,Applied Food Research,pending_date_or_retrieval,2,0,2,0,0,0,
+2772-5774,Green Analytical Chemistry,pending_date_or_retrieval,1,0,1,0,0,0,
+2772-7823,Cleaner Chemical Engineering,pending_date_or_retrieval,1,0,1,0,0,0,
+2772-9125,Cleaner Waste Systems,pending_date_or_retrieval,1,1,0,0,0,0,0.0
+2772-9850,Eco-Environment & Health,included_base,0,0,0,0,0,0,
+2773-045X,Advanced Sensor and Energy Materials,pending_date_or_retrieval,3,1,1,1,1,0,0.0
+2773-1316,Chronicle of Diabetes Research and Practice,included_extension_ge50,1,1,0,0,1,1,1.0
+2773-1766,Redox Biochemistry and Chemistry,pending_date_or_retrieval,1,0,1,0,0,0,
+2773-1839,Nuclear Analysis,pending_date_or_retrieval,1,0,1,0,0,0,
+2773-207X,Hybrid Advances,included_extension_ge50,1,1,0,0,1,1,1.0
+2773-2169,Pharmaceutical Science Advances,included_extension_ge50,1,1,0,0,1,1,1.0
+2773-2371,Advanced Agrochem,pending_date_or_retrieval,1,1,0,0,0,0,0.0
+2776-933X,,included_base,0,0,0,0,0,0,
+2782-2818,Современные инновации системы и технологии - Modern Innovations Systems and Technologies,included_base,0,0,0,0,0,0,
+2789-634X,Journal of Studies in Science and Engineering,included_base,0,0,0,0,0,0,
+2790-5233,Wasit Journal of Pure sciences,included_base,0,0,0,0,0,0,
+2790-8119,Nano Research Energy,included_base,0,0,0,0,0,0,
+2791-3716,MedMat.,excluded_below_50,1,1,0,0,1,0,0.0
+2791-9552,Essentials of Dentistry,included_base,0,0,0,0,0,0,
+2804-3871,Peer Community Journal,included_base,0,0,0,0,0,0,
+2813-0359,Frontiers in Manufacturing Technology,included_base,0,0,0,0,0,0,
+2813-0456,Frontiers in Thermal Engineering,included_base,0,0,0,0,0,0,
+2813-0464,Applied Biosciences,included_base,1,0,0,1,0,0,
+2813-0499,Frontiers in Soft Matter,included_base,0,0,0,0,0,0,
+2813-1010,Frontiers in Membrane Science and Technology,included_base,0,0,0,0,0,0,
+2813-1053,,included_base,0,0,0,0,0,0,
+2813-2181,Frontiers in Quantum Science and Technology,included_base,0,0,0,0,0,0,
+2813-2440,Frontiers in Transplantation,included_base,0,0,0,0,0,0,
+2813-2459,Frontiers in Metals and Alloys,included_base,0,0,0,0,0,0,
+2813-2602,Frontiers in Natural Products,included_base,0,0,0,0,0,0,
+2813-2998,Drugs and Drug Candidates,included_base,0,0,0,0,0,0,
+2813-3137,Targets,included_extension_ge50,1,1,0,0,1,1,1.0
+2813-3145,,included_base,0,0,0,0,0,0,
+2813-3412,Frontiers in Nuclear Engineering,included_base,0,0,0,0,0,0,
+2813-3749,Frontiers in Biomaterials Science,included_base,0,0,0,0,0,0,
+2813-3862,Frontiers in Lab on a Chip Technologies,included_base,0,0,0,0,0,0,
+2813-4974,Frontiers in Batteries and Electrochemistry,included_base,0,0,0,0,0,0,
+2813-530X,Frontiers in Chemical Biology,included_extension_ge50,3,2,0,1,2,2,1.0
+2813-5563,Frontiers in Cell Death,included_base,0,0,0,0,0,0,
+2813-6055,Frontiers in Audiology and Otology,included_base,0,0,0,0,0,0,
+2813-6217,Frontiers in Fuels,included_base,0,0,0,0,0,0,
+2813-6330,Frontiers in Science,included_base,0,0,0,0,0,0,
+2813-6799,Frontiers in Energy Efficiency,included_base,0,0,0,0,0,0,
+2813-7868,Frontiers in Tuberculosis,included_extension_ge50,1,1,0,0,1,1,1.0
+2813-8082,Frontiers in Acoustics,included_base,0,0,0,0,0,0,
+2813-9542,International Journal of Topology,included_base,0,0,0,0,0,0,
+2821-9996,Creative Science,included_base,0,0,0,0,0,0,
+2822-454X,International Journal of Pioneering Technology and Engineering,included_base,0,0,0,0,0,0,
+2828-5174,Ring Mechanical Engineering.,included_base,0,0,0,0,0,0,
+2832-3637,Chemical & Biomedical Imaging,included_extension_ge50,13,11,0,2,11,7,0.6363636363636364
+2834-2860,iRadiology,excluded_below_50,1,1,0,0,1,0,0.0
+2834-894X,Responsive materials,excluded_below_50,2,2,0,0,2,0,0.0
+2835-8279,PRX Life,excluded_below_50,1,1,0,0,1,0,0.0
+2835-8856,Transactions on machine learning research,included_base,0,0,0,0,0,0,
+2836-9106,FlexMat.,excluded_below_50,11,11,0,0,11,0,0.0
+2836-967X,Chem & Bio Engineering,excluded_below_50,1,1,0,0,1,0,0.0
+2837-6714,Optica Quantum,excluded_no_eligible_target,1,0,0,1,0,0,
+2837-8083,Essential Chem,excluded_below_50,1,1,0,0,1,0,0.0
+2837-9020,Exploration of Foods and Foodomics,included_base,0,0,0,0,0,0,
+2940-3391,Aerosol Research,included_base,0,0,0,0,0,0,
+2941-4989,Research and Review Journal of Nondestructive Testing,included_base,0,0,0,0,0,0,
+2943-9981,Advanced Intelligent Discovery,excluded_below_50,1,1,0,0,1,0,0.0
+2948-1104,,included_base,0,0,0,0,0,0,
+2948-1546,Discover Civil Engineering,included_base,0,0,0,0,0,0,
+2948-1562,Discover Oceans,included_base,0,0,0,0,0,0,
+2948-1589,Discover Geoscience,included_base,0,0,0,0,0,0,
+2948-1600,Discover Electronics,included_base,1,1,0,0,1,1,1.0
+2948-1775,npj Materials Sustainability,included_base,0,0,0,0,0,0,
+2948-1937,Health Nanotechnology,included_base,0,0,0,0,0,0,
+2948-197X,npj Imaging,included_base,2,2,0,0,2,2,1.0
+2948-2089,Propulsion and Energy,included_base,0,0,0,0,0,0,
+2948-2119,npj Spintronics,included_base,0,0,0,0,0,0,
+2948-216X,npj Nanophotonics,included_base,0,0,0,0,0,0,
+2948-2348,Biotechnology for Sustainable Materials,included_base,0,0,0,0,0,0,
+2948-2364,Blue Biotechnology,included_base,0,0,0,0,0,0,
+2948-2976,Discover Life,included_base,0,0,0,0,0,0,
+2949-0561,Electrochemical Materials and Technologies,included_base,0,0,0,0,0,0,
+2949-7477,Artificial Intelligence Chemistry,pending_date_or_retrieval,1,1,0,0,0,0,0.0
+2949-8228,Next Materials,pending_date_or_retrieval,31,8,19,4,7,0,0.0
+2949-8236,Next Sustainability,pending_date_or_retrieval,2,1,1,0,1,0,0.0
+2949-8295,Next Nanotechnology,pending_date_or_retrieval,9,1,8,0,1,0,0.0
+2950-2616,Intelligent Oncology,excluded_no_eligible_target,1,0,0,1,0,0,
+2950-3051,Environmental Pollution and Management,pending_date_or_retrieval,1,0,1,0,0,0,
+2950-435X,Biomedical Analysis,pending_date_or_retrieval,1,0,1,0,0,0,
+2950-4821,Precision medicine and engineering.,excluded_no_eligible_target,1,0,0,1,0,0,
+2955-1145,UMYU Scientifica,included_base,2,2,0,0,2,2,1.0
+2955-1617,African Scientific Reports,included_base,0,0,0,0,0,0,
+2955-2303,,included_base,0,0,0,0,0,0,
+2957-6067,Medical and Pharmaceutical Journal,included_base,0,0,0,0,0,0,
+2957-9503,Polyoxometalates,included_base,0,0,0,0,0,0,
+2958-3780,Food Science of Animal Products,included_base,1,0,1,0,0,0,
+2959-0574,Biofunctional Materials,included_base,1,1,0,0,1,1,1.0
+2959-202X,Revue Congolaise des Sciences & Technologies,excluded_below_50,1,1,0,0,1,0,0.0
+2959-3263,Advanced Manufacturing,included_base,0,0,0,0,0,0,
+2960-0421,Carbon Future,included_base,0,0,0,0,0,0,
+2976-8713,RSC Pharmaceutics,included_base,0,0,0,0,0,0,
+2977-0114,Journal of responsible production and consumption.,included_base,0,0,0,0,0,0,
+2980-1486,Journal of Animal Science and Economics,included_base,0,0,0,0,0,0,
+2982-2343,Health and Metabolism,included_base,0,0,0,0,0,0,
+2982-2394,Materials and Interfaces,included_base,1,1,0,0,1,1,1.0
+2994-0974,Artificial photosynthesis.,excluded_below_50,2,2,0,0,2,0,0.0
+2996-9476,Exploration of BioMat-X,included_base,0,0,0,0,0,0,
+2997-3279,Polymer science & technology.,included_extension_ge50,4,4,0,0,4,2,0.5
+3004-8648,Bioscience Nanotechnology,included_base,1,0,0,1,0,0,
+3004-8680,Moore and More,included_base,0,0,0,0,0,0,
+3004-8958,Journal of Materials Science Materials in Engineering,included_base,3,3,0,0,3,3,1.0
+3004-9261,Discover Applied Sciences,included_base,7,4,0,3,4,4,1.0
+3004-9350,Discover Molecules,included_base,1,0,0,1,0,0,
+3004-9377,Discover Polymers.,included_base,1,1,0,0,1,1,1.0
+3004-9520,,included_base,0,0,0,0,0,0,
+3005-1193,Discover Chemistry.,included_base,8,5,0,3,5,5,1.0
+3005-1215,Discover Electrochemistry.,included_base,0,0,0,0,0,0,
+3005-1444,npj Biomedical Innovations.,included_base,0,0,0,0,0,0,
+3005-1452,npj Drug Discovery.,excluded_no_eligible_target,1,0,0,1,0,0,
+3005-1460,npj Artificial Intelligence,included_base,0,0,0,0,0,0,
+3005-1835,Discover Pharmaceutical Sciences,included_base,0,0,0,0,0,0,
+3005-1851,Discover Sensors,included_base,4,2,0,2,2,2,1.0
+3005-3064,,included_base,0,0,0,0,0,0,
+3005-4788,Kirkuk journal of science,included_base,0,0,0,0,0,0,
+3006-0877,Wadi Alshatti University Journal of Pure and Applied Sciences,included_base,0,0,0,0,0,0,
+3006-4252,Food & medicine homology.,included_base,0,0,0,0,0,0,
+3006-791X,,included_base,0,0,0,0,0,0,
+3009-6324,SINAI International Scientific Journal.,excluded_below_50,1,1,0,0,1,0,0.0
+3023-8579,Trends in pharmacy.,included_base,0,0,0,0,0,0,
+3032-7059,Journal of Chemical Engineering Research Progress,included_base,0,0,0,0,0,0,
+3033-0955,Natural History Collections and Museomics,included_base,0,0,0,0,0,0,
+3033-4063,,included_base,0,0,0,0,0,0,
+3049-0146,Innovation of Chemistry & Materials for Sustainability,included_base,0,0,0,0,0,0,
+3050-287X,AI for Science,included_base,0,0,0,0,0,0,
+3051-0031,Chemical Engineering Journal Green and Sustainable,pending_date_or_retrieval,2,1,1,0,1,0,0.0
+3051-1151,Cell Death,pending_date_or_retrieval,1,0,1,0,0,0,
+3059-2232,npj Clean Energy,included_base,0,0,0,0,0,0,
+3059-2658,"Food, Nutrition and Health.",included_base,0,0,0,0,0,0,
+3059-2674,Discover Concrete and Cement,included_base,0,0,0,0,0,0,
+3059-2801,Catal,included_base,0,0,0,0,0,0,
+3059-3719,npj Emerging Contaminants,included_base,0,0,0,0,0,0,
+3059-3727,npj Metamaterials,included_base,0,0,0,0,0,0,
+3059-4308,Communications Sustainability,included_base,0,0,0,0,0,0,
+3059-4391,npj Wireless Technology,included_base,0,0,0,0,0,0,
+3059-4480,Discover Vehicles,included_base,0,0,0,0,0,0,
+3059-4510,Agricultural Products Processing and Storage,included_base,0,0,0,0,0,0,
+3060-6640,Research and Innovation in Food Science and Technology,pending_date_or_retrieval,1,0,1,0,0,0,
+3062-6013,Pharaonic Journal of Science,included_base,0,0,0,0,0,0,
+3065-9736,Academia Nano Science Materials Technology,excluded_below_50,1,1,0,0,1,0,0.0
+3078-6991,Attahadi Medical Journal,included_extension_ge50,1,1,0,0,1,1,1.0
+3079-2738,Natural Science Review,included_base,0,0,0,0,0,0,
+3080-3624,Razi Medical Journal,included_base,0,0,0,0,0,0,
+3080-8618,,included_base,0,0,0,0,0,0,
+3083-3426,,included_base,0,0,0,0,0,0,
+3083-3434,Photochemistry and Spectroscopy,included_base,0,0,0,0,0,0,
+https://openalex.org/S4306515328,Journal of Applied Science and Engineering,included_extension_ge50,1,1,0,0,1,1,1.0
+https://openalex.org/S4306519400,,included_base,0,0,0,0,0,0,
+https://openalex.org/S4306545265,口腔疾病防治,pending_date_or_retrieval,1,0,1,0,0,0,

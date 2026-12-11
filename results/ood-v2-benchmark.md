@@ -44,4 +44,4 @@ All models and peer baselines use the same core membership for a given endpoint.
 | Registered v2.1.0 core | 797 | 9 | Default post-cutoff leaderboard |
 | v2.1.0 archive | 50 | 4 | Verified observations for endpoints below the coverage thresholds |
 
-[Coverage figure (PNG)](../figures/fig3_ood_v2_benchmark_coverage.png) · [Vector PDF](../figures/fig3_ood_v2_benchmark_coverage.pdf)
+[Coverage figure (PNG)](../figures/fig3_ood_v2_benchmark_coverage.png) · [Vector PDF](../figures/fig3_ood_v2_benchmark_coverage.pdf) · [Data curation & provenance descriptor](data-provenance-and-reproducibility.md) · [Curation workflow (EN PNG)](../figures/fig4_v2_1_curation_workflow.png) · [中文溯源流程图 (ZH PNG)](../figures/fig4_v2_1_curation_workflow_zh.png)
